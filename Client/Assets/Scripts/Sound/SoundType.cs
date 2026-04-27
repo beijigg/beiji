@@ -1,0 +1,46 @@
+public enum SoundType
+{
+    BGM,
+    Fishing,
+    UI,
+    audio_ui_btn_back,
+    audio_ui_btn_cast,
+    ThrowingAudio,
+    ReelingAudio,
+    ReelingAudioReeling,
+    LineAudioReeling,
+    ComboOutAudio,
+    ComboLoopAudio,
+    ComboIntoAudio,
+    HPEvent,
+    audio_fishing_throwing_baitintowater,
+    audio_fishing_waiting_fishgathering,
+    audio_fishing_waiting,
+    audio_fishing_drawing_ready,
+    audio_fishing_welldone,
+    audio_fishing_switchrod,
+    audio_ui_targetcollect_collecting,
+    audio_ui_targetcollect_fly,
+    audio_fishing_linebreak,
+    audio_ui_fishingmap,
+    audio_ui_fishingmap_btn_levelup,
+    audio_ui_fishingmap_fishpointfly,
+    audio_ui_fishingmap_btn_detail,
+    audio_fishing_dash,
+    audio_fishing_fail_forcetoobig,
+    audio_fishing_fail_forcetoosmall,
+    audio_fishing_piercing,
+    audio_fishing_jumpout,
+    audio_fishing_jumpinto,
+}
+public enum SoundMainType
+{
+    None,
+    BGM,
+    Fishing,
+    UI,
+    Voice,
+    UILoop,
+    Reward
+}
+

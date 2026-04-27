@@ -1,0 +1,445 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: home09_wateL
+  m_Shader: {fileID: 4800000, guid: e52380eaa118b4aa7adc141fb339553b, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - ADVANCED_LIGHTING
+  - _CAUSTICSMODE_2D
+  - _COLORMODE_COLORS
+  - _DEPTHEXP_ON
+  - _DEPTH_TEX
+  - _DISPLACEMENTMODE_OFF
+  - _EDGEFADE_ON
+  - _NORMALMAP
+  - _NORMALSMODE_SINGLE
+  - _RECEIVE_SHADOWS_OFF
+  - _REFLECTIONMODE_OFF
+  - _SIMPLE_LIGHTING
+  - _SPECULARHIGHLIGHTS_OFF
+  - _TRANSLUCENCY
+  - _UNLIT
+  - _WORLDSPACEUV_ON
+  - _ZCLIP_ON
+  - _ZWRITE_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: _WaveDistance _WaveNormalStr
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 88908a7c7a1f0ed418d1048378c17411, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMapLarge:
+        m_Texture: {fileID: 2800000, guid: b8b8d6f606fb01f4d85ec095b78f8c32, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMapSlope:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CausticsTex:
+        m_Texture: {fileID: 2800000, guid: a6a8433ad00d3e84faa93ed81abb015f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CausticsTex3D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CubemapTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DepthTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlowMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoamTex:
+        m_Texture: {fileID: 2800000, guid: e91f048fea6b6b94eb864b2124843ce9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoamTexDynamic:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _IntersectionNoise:
+        m_Texture: {fileID: 2800000, guid: 5ea3d632911c4b648893c5f9eb4b46a0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMapA:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMapB:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMapFar:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normals:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PlanarReflection:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PlanarReflectionLeft:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RefractionColor:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Shadermap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - Vector1_1942CF3A: 1
+    - Vector1_BE75C478: 32
+    - Vector1_E23F9E57: 0.5
+    - Vector1_E796673B: 10
+    - _ADVANCED_LIGHTING: 1
+    - _AddFoam: 0
+    - _AdvancedLighting: 1
+    - _Advanced_Lighting: 1
+    - _AlphaClip: 0
+    - _AlphaCutoff: 0.5
+    - _AlphaMask: 0
+    - _AmbientStrength: 0.7
+    - _AnimationSpeed: 1
+    - _Blend: 0
+    - _BumpScale: 1
+    - _CROSSPAN_INTERSECTIONOn: 1
+    - _CapsScatterNormals: 0
+    - _CapsScattering: 0
+    - _CapsScatteringIntensity: 1
+    - _CapsScatteringRangeMax: 1
+    - _CapsScatteringRangeMin: 0
+    - _Caustics: 0
+    - _CausticsAngleMask: 0
+    - _CausticsBrightness: 0
+    - _CausticsDirectionMask: 0
+    - _CausticsDistortion: 0.272
+    - _CausticsEnd: 1
+    - _CausticsIntensity: 4
+    - _CausticsMode: 0
+    - _CausticsOn: 0
+    - _CausticsSpeed: 0.005
+    - _CausticsStart: 0
+    - _CausticsTiling: 1
+    - _CausticsTiling3D: 0.5
+    - _ColorAbsorption: 0
+    - _ColorMode: 0
+    - _CrossPan_IntersectionOn: 0
+    - _Cull: 2
+    - _CullMode: 2
+    - _Cutoff: 0.5
+    - _Depth: 2.78
+    - _DepthEnd: 1
+    - _DepthExp: 1
+    - _DepthHorizontal: 0.01
+    - _DepthMode: 0
+    - _DepthStart: 0
+    - _DepthTexture: 1
+    - _DepthVertical: 12
+    - _DisableDepthTexture: 0
+    - _DispMask: 0
+    - _DisplacementMode: 0
+    - _DistanceNormalsOn: 0
+    - _DistanceNormalsTiling: 1.23
+    - _Distortion: 32
+    - _DoubleSided: 0
+    - _DstBlend: 0
+    - _DynamicDisplacement: 1
+    - _DynamicEffects: 0
+    - _DynamicFoam: 1
+    - _DynamicNormal: 1
+    - _EdgeFade: 20
+    - _EdgeSize: 1
+    - _EnvironmentReflections: 1
+    - _EnvironmentReflectionsOn: 1
+    - _FlatShadingOn: 0
+    - _FlowIntensity: 0.1
+    - _FlowSpeed: 1
+    - _Foam: 0
+    - _FoamBaseAmount: 0.651
+    - _FoamCapsIntensity: 1
+    - _FoamCapsRangeMax: 1
+    - _FoamCapsRangeMin: 0
+    - _FoamClipping: 0.596
+    - _FoamDistortion: 0
+    - _FoamOn: 0
+    - _FoamOpacity: 1
+    - _FoamRippleDistance: 1
+    - _FoamRippleSize: 1
+    - _FoamRippleSpeed: 0.1
+    - _FoamRipples: 0
+    - _FoamSize: 0.359
+    - _FoamSpeed: 0.002
+    - _FoamSpeedDynamic: 0.1
+    - _FoamSubSpeed: -0.25
+    - _FoamSubSpeedDynamic: -0.1
+    - _FoamSubTiling: 0.05
+    - _FoamSubTilingDynamic: 2
+    - _FoamTiling: 0.19999993
+    - _FoamTilingDynamic: 0.1
+    - _FoamWaveAmount: 0.89
+    - _FoamWaveMask: 0.841
+    - _FoamWaveMaskExp: 5.64
+    - _FoamWhiteCaps: 0
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _HorizonDistance: 32
+    - _IntersectionClipping: 0.413
+    - _IntersectionFalloff: 0.638
+    - _IntersectionLength: 1.48
+    - _IntersectionOn: 0
+    - _IntersectionRippleDist: 20
+    - _IntersectionRippleStrength: 0.53
+    - _IntersectionSize: 0.944
+    - _IntersectionSource: 0
+    - _IntersectionSpeed: 0.001
+    - _IntersectionStyle: 0
+    - _IntersectionTiling: 0.5
+    - _IntersectionWaveDist: 33.28
+    - _LightColorOn: 0
+    - _LightingMode: 2
+    - _LightingOn: 0
+    - _Metallic: 0
+    - _Metallicness: 0.1
+    - _NORMALMAPOn: 1
+    - _NormalFar: 0
+    - _NormalFarDistance: 200
+    - _NormalMap: 1
+    - _NormalMapAIntensity: 1
+    - _NormalMapBIntensity: 1
+    - _NormalMapFarIntensity: 1
+    - _NormalMapOn: 1
+    - _NormalSpeed: -0.02
+    - _NormalStrength: 0.099
+    - _NormalSubSpeed: -0.6
+    - _NormalSubTiling: 0.5
+    - _NormalTiling: 0.020000007
+    - _NormalsMode: 0
+    - _OcclusionStrength: 1
+    - _Orthographic: 0
+    - _PlanarReflectionsEnabled: 0
+    - _PlanarReflectionsParams: 0
+    - _PointSpotLightReflectionDistortion: 0.415
+    - _PointSpotLightReflectionExp: 64
+    - _PointSpotLightReflectionSize: 1
+    - _PointSpotLightReflectionStrength: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 0
+    - _ReflectionBlur: 0.02
+    - _ReflectionDistortion: 0.045
+    - _ReflectionFresnel: 2.5
+    - _ReflectionFresnelNormal: 0.25
+    - _ReflectionIntensity: 1
+    - _ReflectionLighting: 0.342
+    - _ReflectionMode: 0
+    - _ReflectionRoughness: 0.1
+    - _ReflectionStrength: 1
+    - _Reflectivity: 1
+    - _RefractionAmount: 0.05
+    - _RefractionChromaticAberration: 1
+    - _RefractionOn: 0
+    - _RefractionStrength: 0.079
+    - _RimRize: 1
+    - _RimTiling: 0.025
+    - _RiverModeOn: 0
+    - _SHARP_INERSECTIONOn: 1
+    - _Scattering: 0
+    - _ScatteringIntensity: 1
+    - _ScatteringRangeMax: 1
+    - _ScatteringRangeMin: 0
+    - _ShadingMode: 0
+    - _ShadowStrength: 0.818
+    - _ShoreLineLength: 3.1
+    - _ShoreLineWaveDistance: 6
+    - _ShoreLineWaveStr: 0
+    - _SimpleLighting: 1
+    - _SlopeAngleFalloff: 24.1
+    - _SlopeAngleThreshold: 53
+    - _SlopeFoam: 1
+    - _SlopeSpeed: 4
+    - _SlopeStretching: 0
+    - _SlopeThreshold: 0.25
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SparkleIntensity: 0
+    - _SparkleSize: 0
+    - _SpecularHighlights: 1
+    - _SpecularReflectionsOn: 0
+    - _Speed: 2
+    - _SpeedMul: 0
+    - _SrcBlend: 1
+    - _SunReflectionDistortion: 0.944
+    - _SunReflectionPerturbance: 1
+    - _SunReflectionSize: 0.927
+    - _SunReflectionStrength: 0
+    - _Surface: 0
+    - _TEXTURE_INTERSECTIONOn: 0
+    - _TessMax: 50
+    - _TessMin: 1
+    - _TessValue: 16
+    - _Texture_IntersectionOn: 1
+    - _Tiling: 0.5
+    - _Translucency: 1
+    - _TranslucencyCurvatureMask: 0.665
+    - _TranslucencyExp: 13.6
+    - _TranslucencyOn: 1
+    - _TranslucencyReflectionMask: 0.659
+    - _TranslucencyStrength: 2.45
+    - _TranslucencyStrengthDirect: 0
+    - _UnderwaterRefractionOffset: 0.2
+    - _UnderwaterSurfaceSmoothness: 0.8
+    - _VertexColorDepth: 0
+    - _VertexColorFoam: 0
+    - _VertexColorWaveFlattening: 0
+    - _WaveAmplitude: 1
+    - _WaveCount: 3
+    - _WaveDistance: 0.8
+    - _WaveEffectsBoost: 0
+    - _WaveEndDistance: 1000
+    - _WaveFoamClipping: 0.431
+    - _WaveFoamOn: 0
+    - _WaveHeight: 0.05
+    - _WaveLength: 8
+    - _WaveMesureMax: -2.55
+    - _WaveMesureMin: -2.8
+    - _WaveNormal: 1
+    - _WaveNormalStr: 0.02
+    - _WaveSpeed: 0.2
+    - _WaveStartDistance: 0
+    - _WaveSteepness: 0
+    - _WaveTint: -0.1
+    - _WavesOn: 0
+    - _WorkflowMode: 1
+    - _WorldSpaceUV: 1
+    - _WorldUV: 0
+    - _ZClip: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.09859021, g: 0.12417875, b: 0.23018861, a: 1}
+    - _CausticsClipping: {r: 6, g: 0.3, b: 0, a: 0}
+    - _CausticsSpeed: {r: 1, g: 1, b: -1, a: -1}
+    - _CausticsSpeed3D: {r: 1, g: 1, b: 1, a: 1}
+    - _CausticsTiling: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _DepthColor: {r: 0, g: 0.26, b: 0.4, a: 1}
+    - _DepthMapBounds: {r: -402.3, g: -459.43, b: 0.0012693577, a: 0}
+    - _Direction: {r: 12.09, g: 4.12, b: 0, a: 0}
+    - _DistanceNormalsFadeDist: {r: 198.38568, g: -101.36432, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FlowTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+    - _FoamTiling: {r: 0.01, g: 0.01, b: 0, a: 0}
+    - _HorizonColor: {r: 0.3962264, g: 0.3962264, b: 0.3962264, a: 1}
+    - _IntersectionClipping: {r: 0.61, g: 0.6, b: 0, a: 0}
+    - _IntersectionColor: {r: 0.8415094, g: 0.7922891, b: 0.7922891, a: 1}
+    - _NormalMapASpeeds: {r: 1, g: 1, b: 0.5, a: 0.5}
+    - _NormalMapATilings: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalMapBSpeeds: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalMapBTilings: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalMapFarSpeeds: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalMapFarTilings: {r: 1, g: 1, b: 0.5, a: 0.5}
+    - _NormalTiling: {r: 0.018, g: 0.018, b: 0, a: 0}
+    - _RefractionKey1: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey2: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey3: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey4: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey5: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey6: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey7: {r: -1, g: -1, b: -1, a: -1}
+    - _RefractionKey8: {r: -1, g: -1, b: -1, a: -1}
+    - _RimColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ScatteringColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShallowColor: {r: 0.16228157, g: 0.15677467, b: 0.3660378, a: 1}
+    - _SpecColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    - _UnderWaterColor: {r: 0.25, g: 0.33, b: 0.45, a: 0.25}
+    - _WaterColor: {r: 0.21176466, g: 0.6745098, b: 1, a: 1}
+    - _WaterShallowColor: {r: 0, g: 0.9394503, b: 1, a: 1}
+    - _WaveDirection: {r: -6.97, g: -3.53, b: -1, a: 5.45}
+    - _WaveFadeDistance: {r: 10, g: 80, b: 0, a: 0}
+    - _WaveFoamClipping: {r: 0.48, g: 0.61, b: 0, a: 0}
+  m_BuildTextureStacks: []
+--- !u!114 &6498140463000427223
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 1

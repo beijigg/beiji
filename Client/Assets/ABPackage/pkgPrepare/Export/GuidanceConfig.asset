@@ -1,0 +1,5203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4ea912b51eab064fb7855e5277fa7ad, type: 3}
+  m_Name: GuidanceConfig
+  m_EditorClassIdentifier: 
+  duration: 0.3
+  MaxClickNum: 20
+  ShowSkipTimer: 30
+  SkipGroupNames: 4b0000004d0000005200000054000000
+  SkipLevel: 40
+  guidanceGroupDefines:
+  - Description: "\u5F15\u5BFC\u9493\u9C7C"
+    groupName: 0
+    TriggerConditionsType: 2
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u4E00\u53E5\u5F15\u5BFC\u8BED\u6765\u4ECB\u7ECD"
+      panelName: HomePanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/DownPanel/btn_play
+      assetReference:
+        m_AssetGUID: 161dcbb1d8e4ec34c91afba592f3ccef
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 550}
+      anchorPath: HomePanel/DownMiddlePanel/btn_play
+      textDelayed: 0.5
+      textContent: GuideFish01_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u70B9\u51FBCast\u6309\u94AE"
+      panelName: HomePanel
+      buttonPath: HomePanel/DownMiddlePanel/btn_play
+      popupNode: 
+      highlightedNode:
+      - HomePanel/DownMiddlePanel/btn_play
+      assetReference:
+        m_AssetGUID: 9dd31f486a1e9184f916a510cbc1c2f5
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 550}
+      anchorPath: HomePanel/DownMiddlePanel/btn_play
+      textDelayed: 0.5
+      textContent: GuideFish01_02
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u6709\u9C7C\u4E0A\u94A9\u4E86\uFF01\u5FEB\u70B9\u51FB\uFF01"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      assetReference:
+        m_AssetGUID: 61c5f74fb3b14df4dad48160922f6029
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 1
+      textContent: GuideDec_1048
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F39\u7A97\uFF1A\u957F\u6309\uFF0C\u5F20\u529B\u6761\u8D8A\u5F80\u53F3\u4F24\u5BB3\u8D8A\u9AD8"
+      panelName: FishingPanel_Advanced
+      buttonPath: 
+      popupNode: station_damage
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 5
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0.25
+      textContent: 
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 2
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u957F\u6309\u6309\u94AE\u8FDB\u884C\u6536\u7EBFGuidLine"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      - FishingPanel_Advanced/fish_info/combo
+      - FishingPanel_Advanced/fish_info
+      assetReference:
+        m_AssetGUID: b74b07b7ad88b6b468c9e2bd009d60e6
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 1.25
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 1
+      textContent: GuideFish02_02
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.65
+      fingerRotate: 1.25
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 0
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "claim\u6B65\u9AA4\u786E\u8BA4"
+      panelName: FishingRewardPanel
+      buttonPath: FishingRewardPanel/root_success/reward/btn_play
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 0.25
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 3
+      completeTypeParameter: FishingRewardPanel
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+  - Description: "\u518D\u6B21\u5F15\u5BFC\u9493\u9C7C"
+    groupName: 1
+    TriggerConditionsType: 5
+    TriggerConditionsParameter: Fish_01
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u70B9\u51FBCast\u6309\u94AE"
+      panelName: HomePanel
+      buttonPath: HomePanel/DownMiddlePanel/btn_play
+      popupNode: 
+      highlightedNode:
+      - HomePanel/DownMiddlePanel/btn_play
+      assetReference:
+        m_AssetGUID: 38d9d540b47de7548bce1a5b8bc2e803
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 2.75
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 550}
+      anchorPath: HomePanel/DownMiddlePanel/btn_play
+      textDelayed: 2.25
+      textContent: GuideFish02_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 4
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "tap hook\u6309\u94AE"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      - FishingPanel_Advanced/fish_info/combo
+      - FishingPanel_Advanced/fish_info
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 10
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 1.25
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u957F\u6309\u6309\u94AE\u8FDB\u884C\u6536\u7EBFGuidLine"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      - FishingPanel_Advanced/fish_info/combo
+      - FishingPanel_Advanced/fish_info
+      assetReference:
+        m_AssetGUID: b74b07b7ad88b6b468c9e2bd009d60e6
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 1.25
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 1
+      textContent: GuideFish02_02
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.65
+      fingerRotate: 1.25
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 0
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u8FD9\u4E00\u5B9A\u662F\u6761\u5927\u9C7C\u4F7F\u7528\u5168\u529B\u6536\u7EBF\u6765\u5BF9\u4ED8\u5B83"
+      panelName: FishingPanel_Advanced
+      buttonPath: FishingPanel_Advanced/fish_info/blood
+      popupNode: 
+      highlightedNode:
+      - FishingPanel_Advanced/fish_info/blood
+      assetReference:
+        m_AssetGUID: e249ebb7608163b4c8143591a5a90e7c
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 300
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -425}
+      anchorPath: FishingPanel_Advanced/fish_info/combo
+      textDelayed: 0.5
+      textContent: GuideFish02_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0.75
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u4FDD\u6301\u5728\u7EFF\u8272\u533A\u57DF\u5145\u80FD"
+      panelName: FishingPanel_Advanced
+      buttonPath: FishingPanel_Advanced/fish_info/combo/barRoot/arrow_guidance
+      popupNode: 
+      highlightedNode:
+      - FishingPanel_Advanced/fish_info/combo/barRoot/arrow_guidance
+      - FishingPanel_Advanced/fish_info/combo/barRoot/mid
+      - FishingPanel_Advanced/safearea/middlepanel/btn_draw
+      assetReference:
+        m_AssetGUID: 57c6ff8d1aa5dbd4897d3f789bbb9b89
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -425}
+      anchorPath: FishingPanel_Advanced/fish_info/combo
+      textDelayed: 0
+      textContent: GuideFish02_05
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 0
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5145\u80FD\u6EE1\u4E86\uFF0C\u4E0A\u6ED1\u4F7F\u7528\u5168\u529B\u6536\u7EBF"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - FishingPanel_Advanced/fish_info/combo
+      - safearea/middlepanel/btn_draw
+      assetReference:
+        m_AssetGUID: dd8ce6025fe5e874d9cd4bc63641740b
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -300}
+      anchorPath: FishingPanel_Advanced/fish_info
+      textDelayed: 0.5
+      textContent: GuideFish02_07
+      isFinger: 1
+      fingerType: 2
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 2
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "claim\u6B65\u9AA4\u786E\u8BA4"
+      panelName: FishingRewardPanel
+      buttonPath: FishingRewardPanel/root_success/reward/btn_play
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 0
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 0.25
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 3
+      completeTypeParameter: FishingRewardPanel
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+  - Description: "\u5F15\u5BFC\u8F70\u70B8"
+    groupName: 11
+    TriggerConditionsType: 12
+    TriggerConditionsParameter: 3
+    guidanceDefines:
+    - Description: "\u8F70\u70B8\u522B\u4EBA\u7684\u623F\u5B50\u53EF\u4EE5\u83B7\u5F97\u94B1"
+      panelName: EventIslandBombHeistPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 3a422074deb770c43bfcd31d1f884481
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -600}
+      anchorPath: EventIslandBombHeistPanel/root/target1
+      textDelayed: 0.25
+      textContent: GuideBomb_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5F15\u5BFC\u5EFA\u9020"
+    groupName: 2
+    TriggerConditionsType: 5
+    TriggerConditionsParameter: Fish_02
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u70B9\u51FB\u5EFA\u9020\u4E3B\u754C\u9762\u6309\u94AE\uFF0C\u8FDB\u5165\u5EFA\u9020\u754C\u9762"
+      panelName: HomePanel
+      buttonPath: HomePanel/safearea/DownPanel/btn_zhizhao
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/DownPanel/btn_zhizhao
+      assetReference:
+        m_AssetGUID: a53d804fe748ad9498e864616f2c6fad
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -600}
+      anchorPath: 
+      textDelayed: 0.5
+      textContent: GuideDec_1006
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -135
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u70B9\u51FBconstruction\u6309\u94AE"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_construct
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_construct
+      assetReference:
+        m_AssetGUID: 3fbd7f9bb9a6a0e41a43e13a07e68dd5
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: CampPanel/safearea/DownPanel/btn_construct
+      textDelayed: 0.5
+      textContent: 'GuideDec_1007 '
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u957F\u6309\u5EFA\u9020"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_construct
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_construct
+      assetReference:
+        m_AssetGUID: 73b99fe48ea11df4596d2cc988c87520
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: CampPanel/safearea/DownPanel/btn_construct
+      textDelayed: 5
+      textContent: GuideDec_1016
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.6
+      fingerRotate: 0
+      fingerDelayed: 5.75
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+  - Description: "\u56FA\u5B9A\u5F15\u5BFC\u7684\u540E\u4E00\u7EC4\u5F15\u5BFC\u73A9\u5BB6\u5173\u95ED\u7684"
+    groupName: 12
+    TriggerConditionsType: 5
+    TriggerConditionsParameter: Fixguidance
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u5173\u95ED\u5EFA\u9020\u754C\u9762"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_close/Image
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_close/Image
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 50
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 45
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u56FA\u5B9A\u5F15\u5BFC\u7684\u540E\u4E00\u7EC4\u5F15\u5BFC\u73A9\u5BB6\u5207\u6362\u500D\u7387"
+    groupName: 9
+    TriggerConditionsType: 11
+    TriggerConditionsParameter: 10200000
+    guidanceDefines:
+    - Description: "\u544A\u8BC9\u73A9\u5BB6\u53EF\u4EE5\u5207\u6362\u500D\u7387"
+      panelName: HomePanel
+      buttonPath: HomePanel/DownMiddlePanel/btn_play/beilv
+      popupNode: 
+      highlightedNode:
+      - HomePanel/DownMiddlePanel/btn_play/beilv
+      assetReference:
+        m_AssetGUID: eb4a953da4e35c749b71df5c88cf1fa8
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 60
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: HomePanel/DownMiddlePanel/btn_play
+      textDelayed: 0.75
+      textContent: GuideDec_1018
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u518D\u70B9\u4E00\u6B21\u500D\u7387"
+      panelName: HomePanel
+      buttonPath: HomePanel/DownMiddlePanel/btn_play/beilv
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.25
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u518D\u70B9\u4E00\u6B21\u500D\u7387"
+      panelName: HomePanel
+      buttonPath: HomePanel/DownMiddlePanel/btn_play/beilv
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.25
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FD4\u56DE\u9493\u9C7C"
+      panelName: HomePanel
+      buttonPath: HomePanel/DownMiddlePanel/btn_play
+      popupNode: 
+      highlightedNode:
+      - HomePanel/DownMiddlePanel/btn_play
+      assetReference:
+        m_AssetGUID: 9c0c54f2fd95cf741af4c102e205e29c
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: HomePanel/DownMiddlePanel/btn_play
+      textDelayed: 0
+      textContent: GuideDec_1039
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u6CA1\u949E\u7968\u65F6\u5F15\u5BFC\u53BB\u9493\u9C7C"
+    groupName: 6
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u544A\u8BC9\u73A9\u5BB6\u6CA1\u94B1\u53EF\u4EE5\u9493\u9C7C\u83B7\u5F97"
+      panelName: CampPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 19dac22d81ea97542a9c050279e0be14
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: CampPanel/safearea/DownPanel/btn_construct
+      textDelayed: 0.5
+      textContent: GuideDec_1014
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u7B2C\u4E00\u7AE0\u5F15\u5BFC\u73A9\u5BB6\u53BB\u5EFA\u9020\u523012\u7EA7"
+    groupName: 70
+    TriggerConditionsType: 25
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u70B9\u51FB\u5EFA\u9020\u4E3B\u754C\u9762\u6309\u94AE\uFF0C\u8FDB\u5165\u5EFA\u9020\u754C\u9762"
+      panelName: HomePanel
+      buttonPath: HomePanel/safearea/DownPanel/btn_zhizhao
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/DownPanel/btn_zhizhao
+      assetReference:
+        m_AssetGUID: bb320b85917d24b4dbe897841314e714
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -600}
+      anchorPath: 
+      textDelayed: 0.5
+      textContent: GuideGoBuild02_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -135
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u957F\u6309\u5EFA\u9020"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_construct
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_construct
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.6
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5F15\u5BFC\u73A9\u5BB6\u5F00\u542F\u9493\u7BB1\uFF0C\u8FDB\u884C\u9C7C\u7AFF\u5347\u7EA7"
+    groupName: 21
+    TriggerConditionsType: 18
+    TriggerConditionsParameter: 11100000
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u70B9\u51FBclaim"
+      panelName: RewardPopupPanel
+      buttonPath: RewardPopupPanel/reward_show_1/receive/btn_receive
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 1
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 45
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u901A\u8FC7\u9493\u7BB1\u4F60\u6709\u6982\u7387\u83B7\u5F97\u73CD\u73E0\u548C\u9C7C\u7AFF"
+      panelName: RewardPopupPanel
+      buttonPath: RewardPopupPanel/reward_show_1/receive/btn_receive
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 7fe3ee1a85e08484295b6d895e688436
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 1
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 200}
+      anchorPath: RewardPopupPanel/reward_show_1/receive/btn_receive
+      textDelayed: 2.75
+      textContent: GuideDec_1022
+      isFinger: 1
+      fingerType: 0
+      holdTime: 45
+      fingerRotate: 4.25
+      fingerDelayed: 3.5
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5728\u65B0\u9C7C\u7AFF\u83B7\u5F97\u5C55\u793A\u754C\u9762\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u53BB\u67E5\u770B"
+      panelName: FishingAppearancePanel
+      buttonPath: FishingAppearancePanel/root/new_rod/btn_equip
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u9009\u62E9\u65B0\u9C7C\u7AFF"
+      panelName: FishingRodBagPanel
+      buttonPath: FishingRodBagPanel/root/Guidance
+      popupNode: 
+      highlightedNode:
+      - FishingRodBagPanel/root/Guidance
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 20
+      maskDelayed: 1.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -45
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u88C5\u5907\u65B0\u9C7C\u7AFF"
+      panelName: FishingRodPanel
+      buttonPath: FishingRodPanel/root/LevelRoot/btn_all/btn_equip
+      popupNode: 
+      highlightedNode:
+      - FishingRodPanel/root/LevelRoot/btn_all/btn_equip
+      assetReference:
+        m_AssetGUID: 8b596913ea8d126488cfd55f55cdc3f1
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: FishingRodPanel/root/LevelRoot/btn_all/btn_equip
+      textDelayed: 0.25
+      textContent: GuideDec_1004
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u5347\u7EA7"
+      panelName: FishingRodPanel
+      buttonPath: FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      popupNode: 
+      highlightedNode:
+      - FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      assetReference:
+        m_AssetGUID: 2da7a00b187c2694997ddce277e0871e
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 300}
+      anchorPath: FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      textDelayed: 0.25
+      textContent: GuideDec_1050
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u5347\u7EA7"
+      panelName: FishingRodPanel
+      buttonPath: FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      popupNode: 
+      highlightedNode:
+      - FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 0.25
+      maskScale: 0
+      textBoxType: 0
+      pos: {x: 0, y: 300}
+      anchorPath: 
+      textDelayed: 0.25
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u5347\u7EA7"
+      panelName: FishingRodPanel
+      buttonPath: FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      popupNode: 
+      highlightedNode:
+      - FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 0.25
+      maskScale: 0
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u5347\u7EA7"
+      panelName: FishingRodPanel
+      buttonPath: FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      popupNode: 
+      highlightedNode:
+      - FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 0.25
+      maskScale: 0
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0.25
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u5173\u95ED\u754C\u9762"
+      panelName: FishingRodPanel
+      buttonPath: FishingRodPanel/bottom/btn_close/Image
+      popupNode: 
+      highlightedNode:
+      - FishingRodPanel/root/LevelRoot/btn_all/btn_levelup
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 65
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 30
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5F00\u5B8C\u9493\u7BB1\u8FD4\u56DE\u5EFA\u9020\u754C\u9762\uFF0C\u8F7B\u5F15\u5BFC\u73A9\u5BB6\u5EFA\u9020"
+    groupName: 91
+    TriggerConditionsType: 5
+    TriggerConditionsParameter: BoxOpen
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u957F\u6309\u5EFA\u9020"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_construct
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_construct
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 400}
+      anchorPath: CampPanel/safearea/DownPanel/btn_construct
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.6
+      fingerRotate: 0
+      fingerDelayed: 0.25
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u73A9\u5BB6\u8D2D\u4E70\u5B8C\u793C\u5305\u540E\u5F15\u5BFC\u53BB\u9C7C\u7AFF\u754C\u9762\u770B\u4E00\u773C"
+    groupName: 22
+    TriggerConditionsType: 16
+    TriggerConditionsParameter: 4001011
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u8FDB\u5165\u9C7C\u7AFF\u754C\u9762"
+      panelName: FishingAppearancePanel
+      buttonPath: FishingAppearancePanel/root/new_rod/btn_equip
+      popupNode: 
+      highlightedNode:
+      - FishingAppearancePanel/root/new_rod/btn_equip
+      assetReference:
+        m_AssetGUID: 174f200530cad234c8cbcc35cb567a7e
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 350}
+      anchorPath: FishingAppearancePanel/root/new_rod/btn_equip
+      textDelayed: 0.25
+      textContent: GuideBuyPack_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -45
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u9009\u62E9\u65B0\u9C7C\u7AFF"
+      panelName: FishingRodBagPanel
+      buttonPath: FishingRodBagPanel/root/Guidance
+      popupNode: 
+      highlightedNode:
+      - FishingRodBagPanel/root/Guidance
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 20
+      maskDelayed: 1.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -45
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5F15\u5BFC\u523A\u9C7C"
+    groupName: 20
+    TriggerConditionsType: 11
+    TriggerConditionsParameter: 11300000
+    guidanceDefines:
+    - Description: "\u544A\u8BC9\u73A9\u5BB6\u523A\u9C7C\u7684\u64CD\u4F5C"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 554b6848c6497a34a82471b55814aa10
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 2.25
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 425}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.25
+      textContent: GuideStabFish_02
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u901A\u8FC7\u523A\u9C7C\u53EF\u4EE5\u5927\u91CF\u51CF\u5C11\u548C\u9C7C\u640F\u6597\u7684\u65F6\u95F4"
+      panelName: FishingPanel_Advanced
+      buttonPath: FishingPanel_Advanced/fish_info/blood
+      popupNode: 
+      highlightedNode:
+      - FishingPanel_Advanced/fish_info/blood
+      assetReference:
+        m_AssetGUID: b1a2c43e3f8d9ea4683e4740fa53a872
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 300
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -300}
+      anchorPath: FishingPanel_Advanced/fish_info/blood/icon_fish
+      textDelayed: 1
+      textContent: GuideStabFish_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u7B2C\u516D\u6761\u5F15\u5BFC"
+    groupName: 69
+    TriggerConditionsType: 12
+    TriggerConditionsParameter: 5
+    guidanceDefines:
+    - Description: "##\u9C7C\u5F00\u59CB\u9003\u8131\u65F6\u89E6\u53D1\uFF0C\u9C7C\u8981\u9003\u8DD1\u4E86\uFF1F\u6211\u4EEC\u4E0D\u80FD\u8BA9\u5B83\u8DD1\u4E86"
+      panelName: FishingPanel_Advanced
+      buttonPath: GuidePos
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: af0362c56efd850459d0435492ec3a95
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -425}
+      anchorPath: FishingPanel_Advanced/fish_info/combo
+      textDelayed: 0
+      textContent: GuideFishEscape_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.5
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5168\u529B\u6536\u7EBF\u53EF\u4EE5\u628A\u6B63\u5728\u9003\u8DD1\u7684\u9C7C\u5F80\u56DE\u62C9"
+      panelName: FishingPanel_Advanced
+      buttonPath: GuidePos
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 22f84004e264d17438f51ff05eadecd9
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -425}
+      anchorPath: FishingPanel_Advanced/fish_info/combo
+      textDelayed: 0
+      textContent: GuideFishEscape_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.5
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u957F\u6309\u4FDD\u6301\u5728\u7EFF\u8272\u533A\u57DF\u8FDB\u884C\u5145\u80FD"
+      panelName: FishingPanel_Advanced
+      buttonPath: FishingPanel_Advanced/fish_info/combo/barRoot/arrow_guidance
+      popupNode: 
+      highlightedNode:
+      - FishingPanel_Advanced/fish_info/combo/barRoot/arrow_guidance
+      - FishingPanel_Advanced/fish_info/combo/barRoot/mid
+      - FishingPanel_Advanced/safearea/middlepanel/btn_draw
+      assetReference:
+        m_AssetGUID: 4da8c207ccfbac74f8193bf81d59de0f
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -425}
+      anchorPath: FishingPanel_Advanced/fish_info/combo
+      textDelayed: 0
+      textContent: GuideFishEscape_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 0
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u4E0A\u6ED1\u64CD\u4F5C"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 28271faf29d0302499f212c1bf382a80
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: GuideFish02_06
+      isFinger: 1
+      fingerType: 2
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.25
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "claim\u6B65\u9AA4\u786E\u8BA4"
+      panelName: FishingRewardPanel
+      buttonPath: FishingRewardPanel/root_success/reward/btn_play
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 0
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 0.25
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 3
+      completeTypeParameter: FishingRewardPanel
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+  - Description: "\u7B2C\u516D\u6761\u9C7C\u7ED3\u675F\uFF0C\u5F15\u5BFC\u73A9\u5BB6\u53BB\u5EFA\u9020"
+    groupName: 75
+    TriggerConditionsType: 5
+    TriggerConditionsParameter: FishEscape
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u70B9\u51FB\u5EFA\u9020\u4E3B\u754C\u9762\u6309\u94AE\uFF0C\u8FDB\u5165\u5EFA\u9020\u754C\u9762"
+      panelName: HomePanel
+      buttonPath: HomePanel/safearea/DownPanel/btn_zhizhao
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/DownPanel/btn_zhizhao
+      assetReference:
+        m_AssetGUID: fb086417b7926764894451bbaf342c2b
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -600}
+      anchorPath: 
+      textDelayed: 0.5
+      textContent: GuideBuilding02_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -135
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u957F\u6309\u5EFA\u9020"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_construct
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_construct
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.6
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+  - Description: "\u5F15\u5BFC\u73A9\u5BB6\u5347\u7EA7\u9C7C\u5361"
+    groupName: 3
+    TriggerConditionsType: 11
+    TriggerConditionsParameter: 10600000
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u8FDB\u5165\u5730\u56FE\u754C\u9762"
+      panelName: HomePanel
+      buttonPath: HomePanel/safearea/DownPanel/btn_task
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/DownPanel/btn_task
+      assetReference:
+        m_AssetGUID: 0996d2042675176429c0c6077a8727ea
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -650}
+      anchorPath: 
+      textDelayed: 0.25
+      textContent: GuideMap_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 45
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u7B2C\u4E00\u4E2A\u9C7C\u5361"
+      panelName: FishingMapPanel
+      buttonPath: root/panel_card/GuideItem
+      popupNode: 
+      highlightedNode:
+      - FishingMapPanel/root/GuideItem
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 10
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -45
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u9C7C\u5361\u8FBE\u5230\u4E00\u5B9A\u6570\u91CF\u53EF\u4EE5\u8FDB\u884C\u5347\u7EA7"
+      panelName: FishingMapPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode:
+      - FishingMapPanel/root_card/fish_card/card/bg_bar
+      assetReference:
+        m_AssetGUID: 5e2632d9d805b3e47aa193e94bb49d42
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 0
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 250}
+      anchorPath: FishingMapPanel/root_card/btn_upgrade
+      textDelayed: 0
+      textContent: GuideMap_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u5347\u7EA7\u6309\u94AE"
+      panelName: FishingMapPanel
+      buttonPath: FishingMapPanel/root_card/btn_upgrade
+      popupNode: 
+      highlightedNode:
+      - FishingMapPanel/root_card/btn_upgrade
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u6C34\u65CF\u9986\u5C04\u9C7C\u7B2C\u4E00\u6B21\u65B0\u624B\u5F15\u5BFC"
+    groupName: 68
+    TriggerConditionsType: 12
+    TriggerConditionsParameter: 8
+    guidanceDefines:
+    - Description: "\u957F\u6309\u6253\u5F00\u7784\u51C6\u955C"
+      panelName: EventFishHuntingPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 509b1e3bb0df8b74990ab994978f8d59
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: EventFishHuntingPanel/root/switch/btn_switch
+      textDelayed: 0
+      textContent: GuideRaid02_01
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.45
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "claim\u6B65\u9AA4\u786E\u8BA4"
+      panelName: EventFishHuntingPanel
+      buttonPath: EventFishHuntingPanel/root/root_settlement/btn_play
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 0.25
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 3
+      completeTypeParameter: EventFishHuntingPanel
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u6C34\u65CF\u9986\u5C04\u9C7C\u7684\u65B0\u624B\u5F15\u5BFC"
+    groupName: 67
+    TriggerConditionsType: 12
+    TriggerConditionsParameter: 17
+    guidanceDefines:
+    - Description: "\u5FEB\u770B\uFF01\u90A3\u6709\u6761\u5F88\u7279\u522B\u7684\u9C7C\uFF01#\u8FD9\u4E2A\u5F15\u5BFC\u7ED3\u675F\u955C\u5934\u5F97\u8DDF\u8FC7\u53BB"
+      panelName: EventFishHuntingPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 33861c9effd5011408e6d080d4420530
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: EventFishHuntingPanel/root/switch/btn_switch
+      textDelayed: 0.25
+      textContent: GuideRaid_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u957F\u6309\u6253\u5F00\u7784\u51C6\u955C\u7784\u51C6"
+      panelName: EventFishHuntingPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 509b1e3bb0df8b74990ab994978f8d59
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: EventFishHuntingPanel/root/switch/btn_switch
+      textDelayed: 0
+      textContent: GuideRaid02_01
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.45
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "claim\u6B65\u9AA4\u786E\u8BA4"
+      panelName: EventFishHuntingPanel
+      buttonPath: EventFishHuntingPanel/root/root_settlement/btn_play
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 0.25
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 3
+      completeTypeParameter: EventFishHuntingPanel
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 1
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5F15\u5BFC\u5730\u56FE\u5207\u6362"
+    groupName: 4
+    TriggerConditionsType: 7
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u5DE6\u53F3\u7684\u5730\u56FE"
+      panelName: FishingMapPanel
+      buttonPath: root/Scroll item/Viewport/item
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: f8e7ec6bba91e1542af28cf30bbea3bf
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -200}
+      anchorPath: 
+      textDelayed: 0.5
+      textContent: GuideDec_1012
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.75
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5F15\u5BFC\u73A9\u5BB6\u6C34\u65CF\u9986"
+    groupName: 65
+    TriggerConditionsType: 11
+    TriggerConditionsParameter: 12000000
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u8FDB\u5165\u6C34\u65CF\u9986\u754C\u9762"
+      panelName: HomePanel
+      buttonPath: HomePanel/safearea/DownPanel/btn_guild
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/DownPanel/btn_guild
+      assetReference:
+        m_AssetGUID: 8eecf5b7e71c41440ad6c2208fe0a89b
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -650}
+      anchorPath: 
+      textDelayed: 0.25
+      textContent: GuideAquarium_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 45
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FBgo"
+      panelName: AquariumDetectPanel
+      buttonPath: AquariumDetectPanel/root_main/btn_enter
+      popupNode: 
+      highlightedNode:
+      - AquariumDetectPanel/root_main/btn_enter
+      assetReference:
+        m_AssetGUID: ba3155da7c58b58458e9578b2f872d8e
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -350}
+      anchorPath: 
+      textDelayed: 1
+      textContent: GuideAquarium_02
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u67E5\u770B"
+      panelName: AquariumPanel
+      buttonPath: AquariumPanel/root/partner/slot1
+      popupNode: 
+      highlightedNode:
+      - AquariumPanel/root/partner/slot1
+      assetReference:
+        m_AssetGUID: 80717b8cf0b5ce14ea8267a9aa596e75
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 65
+      maskDelayed: 2
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 250}
+      anchorPath: AquariumPanel/root/partner/slot1
+      textDelayed: 2
+      textContent: GuideAquarium_03
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 2.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+    - Description: "\u544A\u8BC9\u73A9\u5BB6\u8FD8\u9700\u8981\u4E00\u4E9B\u65F6\u95F4\u624D\u53EF\u4EE5\u5B75\u5316"
+      panelName: AquariumPanel
+      buttonPath: AquariumPanel/egg_tips/bg_bar/bar
+      popupNode: 
+      highlightedNode:
+      - AquariumPanel/egg_tips/bg_bar/bar
+      assetReference:
+        m_AssetGUID: 47f7c4b0de2364643b17bde49a9bc968
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 20
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -250}
+      anchorPath: FishingMapPanel/root_card/btn_upgrade
+      textDelayed: 0.5
+      textContent: GuideAquarium_04
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+    - Description: "\u7B49\u4E0D\u53CA\u4E86\uFF1F\u8BA9\u6211\u4EEC\u6765\u52A0\u901F\u5B75\u5316\u5427"
+      panelName: AquariumPanel
+      buttonPath: AquariumPanel/egg_tips/btn_speedup
+      popupNode: 
+      highlightedNode:
+      - AquariumPanel/egg_tips/btn_speedup
+      assetReference:
+        m_AssetGUID: 006efd93be351c146ae422cd8aa165de
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 10
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -250}
+      anchorPath: FishingMapPanel/root_card/btn_upgrade
+      textDelayed: 0
+      textContent: GuideAquarium_05
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+    - Description: "\u8BA9\u73A9\u5BB6\u70B9\u51FBfree\u7684\u6309\u94AE"
+      panelName: SpeedupPopupPanel
+      buttonPath: SpeedupPopupPanel/SpeedupPopupPanel/root/btn_advert/btn_adv
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 150
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.25
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+    - Description: "\u6709\u4E00\u5B9A\u6982\u7387\u53EF\u4EE5\u83B7\u5F97\u53D8\u5F02\u7684\u9C7C"
+      panelName: AquariumPanel
+      buttonPath: AquariumPanel/root/partner/slot2
+      popupNode: 
+      highlightedNode:
+      - AquariumPanel/root/partner/slot2
+      assetReference:
+        m_AssetGUID: 5e590812731e755448054abaf1b4535d
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 300}
+      anchorPath: AquariumPanel/root/partner/slot2
+      textDelayed: 0.75
+      textContent: GuideAquarium_07
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u8F6C\u76D8\u73A9\u6CD5\u5F15\u5BFC"
+    groupName: 10
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 8-2
+    guidanceDefines:
+    - Description: "\u7ED9\u73A9\u5BB6\u4ECB\u7ECD\u8F6C\u76D8\u73A9\u6CD5"
+      panelName: FishingTurntablePanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 11305844184b47e45a3ae86021ef1cc0
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 300
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 600}
+      anchorPath: 
+      textDelayed: 0.25
+      textContent: GuideDec_1032
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+  - Description: "\u5F15\u5BFC\u73A9\u5BB6\u4FEE\u6539\u5934\u50CF\u548C\u59D3\u540D"
+    groupName: 18
+    TriggerConditionsType: 8
+    TriggerConditionsParameter: 35
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u8FDB\u5165\u66F4\u591A\u4FE1\u606F\u754C\u9762"
+      panelName: HomePanel
+      buttonPath: HomePanel/top_area/resource/btn_menu
+      popupNode: 
+      highlightedNode:
+      - HomePanel/top_area/resource/btn_menu
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 35
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0.25
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -45
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FBexchange\u6309\u94AE"
+      panelName: FishingMorePanel
+      buttonPath: FishingMorePanel/bg/btn_head/guidance
+      popupNode: 
+      highlightedNode:
+      - FishingMorePanel/bg/btn_head
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 30
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u4FEE\u6539\u540D\u5B57"
+      panelName: PlayerHeadPopupPanel
+      buttonPath: PlayerHeadPopupPanel/root/btn_head/text_name/btn_change
+      popupNode: 
+      highlightedNode:
+      - PlayerHeadPopupPanel/root/btn_head/text_name/btn_change
+      assetReference:
+        m_AssetGUID: 1fd14f0bbe902ca4e8d4fbe53e90ff4e
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 20
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 800}
+      anchorPath: 
+      textDelayed: 0
+      textContent: GuideDec_1040
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u7B2C\u4E00\u7AE0\u5F15\u5BFC\u73A9\u5BB6\u53BB\u5EFA\u9020"
+    groupName: 28
+    TriggerConditionsType: 22
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u70B9\u51FB\u5EFA\u9020\u4E3B\u754C\u9762\u6309\u94AE\uFF0C\u8FDB\u5165\u5EFA\u9020\u754C\u9762"
+      panelName: HomePanel
+      buttonPath: HomePanel/safearea/DownPanel/btn_zhizhao
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/DownPanel/btn_zhizhao
+      assetReference:
+        m_AssetGUID: 7d6fff4076315714caf3b6be9e2ab087
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 100
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -600}
+      anchorPath: 
+      textDelayed: 0.5
+      textContent: GuideGoBuilding_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -135
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u70B9\u51FBconstruction\u6309\u94AE"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_construct
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_construct
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 400}
+      anchorPath: CampPanel/safearea/DownPanel/btn_construct
+      textDelayed: 0.5
+      textContent: 
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.6
+      fingerRotate: 0
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u51B0\u96EA\u7687\u540E\u5F15\u5BFC"
+    groupName: 29
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u5C4F\u5E55\u88AB\u51BB\u4F4F\u4E86\uFF1F\u5FEB\u8FDE\u7EED\u70B9\u51FB5\u6B21\u6253\u788E\u5B83"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      assetReference:
+        m_AssetGUID: ad4e00f53fece2b4dba65fd8c6698191
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.2
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.2
+      textContent: GuideFishSkill_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 2
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5783\u573E\u9C7C\u5F15\u5BFC"
+    groupName: 106
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u9C7C\u7EBF\u78B0\u5230\u6CB9\u6876\u4F1A\u88AB\u6302\u4F4F"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      assetReference:
+        m_AssetGUID: 21f9dccfef74087459b85936ae401df9
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.5
+      textContent: PollutionFishSkill_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5FEB\u8FDE\u7EED\u70B9\u51FB5\u6B21\u6253\u788E\u5B83"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      assetReference:
+        m_AssetGUID: 94ccf0eaed4d0e94484aa67a4429087b
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.2
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.2
+      textContent: PollutionFishSkill_02
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u7535\u9CD7\u5F15\u5BFC"
+    groupName: 30
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u7B80\u5355\u4ECB\u7ECD\uFF0C"
+      panelName: FishingPanel_Advanced
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: b9bc83d14e99264459a1d44b825402ce
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.5
+      textContent: ElectricFishSkill_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u6CBC\u6CFD\u4E4B\u738B\u5F15\u5BFC"
+    groupName: 71
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u544A\u8BC9\u8150\u8680\u5F20\u529B\u6761\u8FD9\u4EF6\u4E8B"
+      panelName: FishingPanel_Advanced
+      buttonPath: FishingPanel_Advanced/fish_info/blood
+      popupNode: 
+      highlightedNode:
+      - FishingPanel_Advanced/fish_info/combo
+      assetReference:
+        m_AssetGUID: bfa42cc471f1915498cd08cad6d8250b
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 20
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 1
+      textContent: CorruptFishSkill_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u4E0A\u6ED1\u91CA\u653E\u5168\u529B\u6536\u7EBF\u6765\u963B\u6B62\u5B83\u91CA\u653E\u6280\u80FD"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      - FishingPanel_Advanced/fish_info/combo
+      assetReference:
+        m_AssetGUID: 3d8152c0835fb2541a8a4c17f99286ea
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.5
+      textContent: CorruptFishSkill_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u9521\u5175\u9C7C\u5F15\u5BFC"
+    groupName: 100
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u4E0A\u6ED1\u91CA\u653E\u5168\u529B\u6536\u7EBF\u6765\u963B\u6B62\u5B83\u91CA\u653E\u6280\u80FD"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      - FishingPanel_Advanced/fish_info/combo
+      assetReference:
+        m_AssetGUID: a3f3601c2520073449d579d7571f8d25
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.5
+      textContent: TinFishSkill_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u57C3\u53CA\u9C7C\u5F15\u5BFC"
+    groupName: 104
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u5C3D\u5FEB\u628A\u5B83\u62FF\u4E0B\uFF01"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      - FishingPanel_Advanced/fish_info/combo
+      assetReference:
+        m_AssetGUID: a4e04ff1ffb5fe34e9958764cbb373eb
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.5
+      textContent: EgyptianFishSkill_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 3
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u590D\u6D3B\u8282\u9C7C\u5F15\u5BFC"
+    groupName: 109
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u5B83\u5F88\u5FEB\u5C31\u4F1A\u9003\u8DD1"
+      panelName: FishingPanel_Advanced
+      buttonPath: safearea/middlepanel/btn_draw
+      popupNode: 
+      highlightedNode:
+      - safearea/middlepanel/btn_draw
+      - FishingPanel_Advanced/fish_info/combo
+      assetReference:
+        m_AssetGUID: 2794ff00886d1dc45932fea89dd45234
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 400}
+      anchorPath: safearea/middlepanel/btn_draw
+      textDelayed: 0.5
+      textContent: EasterFishSkill_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5C04\u51FB\u6D3B\u52A8\u5F15\u5BFC"
+    groupName: 62
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 7-1
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u8BE6\u60C5\u5F39\u7A97"
+      panelName: EventWinterShootingPanel
+      buttonPath: EventWinterShootingPanel/root_main/title/btn_questionmark
+      popupNode: 
+      highlightedNode:
+      - EventWinterShootingPanel/root_main/title/btn_questionmark
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 1.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.75
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u9776\u573A\u5C04\u51FB\u8DB3\u7403"
+    groupName: 85
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 7-5
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u8BE6\u60C5\u5F39\u7A97"
+      panelName: EventGatherCoreFootballPanel
+      buttonPath: EventGatherCoreFootballPanel/root/title/btn_questionmark
+      popupNode: 
+      highlightedNode:
+      - EventGatherCoreFootballPanel/root/title/btn_questionmark
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 1.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.75
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u9B54\u836F\u5F15\u5BFC"
+    groupName: 63
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 4-5
+    guidanceDefines:
+    - Description: "\u5C55\u793A\u4E0B\u65B9\u4E09\u4E2A\u74F6\u5B50"
+      panelName: EventPotionPanel
+      buttonPath: root_main/item_group/displayItem2
+      popupNode: 
+      highlightedNode:
+      - root_main/item_group/displayItem2
+      - root_main/item_group/displayItem1
+      - root_main/item_group/displayItem3
+      assetReference:
+        m_AssetGUID: c0496d355e59b8749a89ab1fd3056159
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 5
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 250}
+      anchorPath: root_main/item_group
+      textDelayed: 0.75
+      textContent: GuidePotion_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.75
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u70B9\u51FB\u7B2C\u4E00\u4E2A\u74F6\u5B50"
+      panelName: EventPotionPanel
+      buttonPath: root_main/item_group/displayItem1
+      popupNode: 
+      highlightedNode:
+      - root_main/item_group/displayItem1
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 250}
+      anchorPath: root_main/item_group
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -90
+      fingerDelayed: 0
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 1
+    - Description: "\u70B9\u51FB\u7B2C\u4E8C\u4E2A\u74F6\u5B50"
+      panelName: EventPotionPanel
+      buttonPath: root_main/item_group/displayItem2
+      popupNode: 
+      highlightedNode:
+      - EventPotionPanel/root_main/item_group/displayItem2
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 250}
+      anchorPath: root_main/item_group
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -90
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+    - Description: "\u70B9\u51FB\u7B2C\u4E09\u4E2A\u74F6\u5B50"
+      panelName: EventPotionPanel
+      buttonPath: root_main/item_group/displayItem3
+      popupNode: 
+      highlightedNode:
+      - EventPotionPanel/root_main/item_group/displayItem3
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 200
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 250}
+      anchorPath: root_main/item_group
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -90
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 3
+    - Description: "\u6B63\u786E\u7684\u4F4D\u7F6E"
+      panelName: EventPotionPanel
+      buttonPath: root_main/PotionScrollView/Container/Data_Item-0/gild_group/gild1
+      popupNode: 
+      highlightedNode:
+      - root_main/PotionScrollView/Container/Data_Item-0/gild_group/gild1
+      assetReference:
+        m_AssetGUID: 52d04be73e49e874fb7124a04e712d5d
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 1
+      maskDelayed: 3.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 250}
+      anchorPath: root_main/item_group
+      textDelayed: 3
+      textContent: GuidePotion_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -90
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 4
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 4
+    - Description: "\u9519\u8BEF\u7684\u4F4D\u7F6E"
+      panelName: EventPotionPanel
+      buttonPath: root_main/PotionScrollView/Container/Data_Item-0/gild_group/gild2
+      popupNode: 
+      highlightedNode:
+      - root_main/PotionScrollView/Container/Data_Item-0/gild_group/gild2
+      - root_main/PotionScrollView/Container/Data_Item-0/gild_group/gild3
+      assetReference:
+        m_AssetGUID: ef27eb1cb30e89944b5d02895ae79d00
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 20
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 250}
+      anchorPath: root_main/item_group
+      textDelayed: 0.5
+      textContent: GuidePotion_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -90
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 5
+    - Description: "\u5956\u52B1"
+      panelName: EventPotionPanel
+      buttonPath: root_main/btn_bubble_task/bg_bar
+      popupNode: 
+      highlightedNode:
+      - root_main/btn_bubble_task/btn_reward
+      - root_main/btn_bubble_task/bg_bar
+      assetReference:
+        m_AssetGUID: 076eb91d74c608f4696c8a65427e4b6b
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 20
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -150}
+      anchorPath: root_main/btn_bubble_task/bg_bar
+      textDelayed: 0.5
+      textContent: GuidePotion_04
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: -90
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u7535\u94BB\u6D3B\u52A8\u5F15\u5BFC"
+    groupName: 72
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 7-2
+    guidanceDefines:
+    - Description: "\u6D88\u8017\u6C7D\u6CB9\u6765\u542F\u52A8\u7535\u94BB"
+      panelName: EventBreakDrillPanel
+      buttonPath: EventBreakDrillPanel/root/icon_ticket
+      popupNode: 
+      highlightedNode:
+      - EventBreakDrillPanel/root/icon_ticket
+      assetReference:
+        m_AssetGUID: e18fbb451961eed429222cc7cd4325cd
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 10
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 230}
+      anchorPath: EventBreakDrillPanel/root/icon_ticket
+      textDelayed: 1.5
+      textContent: GuideDrilling01_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u7B2C\u4E00\u4E2A\u6309\u94AE"
+      panelName: EventBreakDrillPanel
+      buttonPath: EventBreakDrillPanel/root/target1/btn_start/Ani_Container/icon
+      popupNode: 
+      highlightedNode:
+      - EventBreakDrillPanel/root/target1/btn_start/Ani_Container/icon
+      - EventBreakDrillPanel/root/target1/mask/drill
+      assetReference:
+        m_AssetGUID: e8492478fe3a32247a9b3d67471c532f
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 30
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 250}
+      anchorPath: EventBreakDrillPanel/root/target1/btn_start/Ani_Container/icon
+      textDelayed: 0
+      textContent: GuideDrilling01_02
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.8
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+    - Description: "\u96C6\u9F50\u94BB\u77F3\u53EF\u4EE5\u83B7\u5F97\u5927\u5956"
+      panelName: EventBreakDrillPanel
+      buttonPath: EventBreakDrillPanel/root/reward1
+      popupNode: 
+      highlightedNode:
+      - EventBreakDrillPanel/root/reward1
+      assetReference:
+        m_AssetGUID: 8d9feda21cfc76c468ffd757eac67776
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 3.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -250}
+      anchorPath: EventBreakDrillPanel/root/reward1
+      textDelayed: 3.5
+      textContent: GuideDrilling01_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u9C7C\u7F38\u5EFA\u9020\u65B0\u624B\u5F15\u5BFC"
+    groupName: 73
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 4-3
+    guidanceDefines:
+    - Description: "\u4F60\u53EF\u4EE5\u9080\u8BF7\u4F19\u4F34\u6765\u5E2E\u52A9\u4F60\u5EFA\u9020"
+      panelName: EventPartnerJurassicbuildingPanel
+      buttonPath: EventPartnerJurassicbuildingPanel/root_main/btn_fishbow1
+      popupNode: 
+      highlightedNode:
+      - EventPartnerJurassicbuildingPanel/root_main/btn_fishbow1
+      - EventPartnerJurassicbuildingPanel/root_main/btn_fishbow2
+      - EventPartnerJurassicbuildingPanel/root_main/btn_fishbow3
+      - EventPartnerJurassicbuildingPanel/root_main/btn_fishbow4
+      assetReference:
+        m_AssetGUID: b1a234e78469cb0448b29d3e7f1f3639
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 300}
+      anchorPath: EventPartnerJurassicbuildingPanel/root_main/icon_ticket
+      textDelayed: 1
+      textContent: GuidePartners01_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u906E\u7F69\u4F7F\u89C6\u7EBF\u96C6\u4E2D\u5728\u5956\u52B1
+        \u5B8C\u6210\u56DB\u4E2A\u5EFA\u9020\u83B7\u5F97\u5927\u5956"
+      panelName: EventPartnerJurassicbuildingPanel
+      buttonPath: EventPartnerJurassicbuildingPanel/root_main/target/bg_areaInfo
+      popupNode: 
+      highlightedNode:
+      - EventPartnerJurassicbuildingPanel/root_main/target
+      assetReference:
+        m_AssetGUID: d52714570acb5714e984606799162d1a
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: -450}
+      anchorPath: EventPartnerJurassicbuildingPanel/root_main/target
+      textDelayed: 0.75
+      textContent: GuidePartners01_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u70B9\u51FB\u52A0\u53F7 \u70B9\u51FB\u8FDB\u884C\u9080\u8BF7"
+      panelName: EventPartnerJurassicbuildingPanel
+      buttonPath: EventPartnerJurassicbuildingPanel/root_main/btn_fishbow3
+      popupNode: 
+      highlightedNode:
+      - EventPartnerJurassicbuildingPanel/root_main/btn_fishbow3
+      assetReference:
+        m_AssetGUID: 7e349a4e566e7494f804a4f023e8fa14
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 20
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 300}
+      anchorPath: EventPartnerJurassicbuildingPanel/root_main/btn_fishbow3
+      textDelayed: 0.5
+      textContent: GuidePartners01_03
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 3
+    - Description: "\u5FEB\u6765\u9080\u8BF7\u4F60\u7684\u670B\u53CB\u4E00\u8D77\u73A9\u5427"
+      panelName: EventPartnerInvitePopupPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u4F19\u4F34\u5EFA\u9020\u77FF\u5DE5\u7248\u65B0\u624B\u5F15\u5BFC"
+    groupName: 73
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 15-1
+    guidanceDefines:
+    - Description: "\u906E\u7F69\u4F7F\u89C6\u7EBF\u96C6\u4E2D\u5728\u5956\u52B1
+        \u5B8C\u62103\u4E2A\u4EFB\u52A1\u83B7\u5F97\u5927\u5956"
+      panelName: EventPartnerMiningPanel
+      buttonPath: EventPartnerMiningPanel/root/target
+      popupNode: 
+      highlightedNode:
+      - EventPartnerMiningPanel/root/target
+      assetReference:
+        m_AssetGUID: ff19fb4ce280b554cbf83906bec446fb
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 5
+      maskDelayed: 1.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -300}
+      anchorPath: EventPartnerMiningPanel/root/target
+      textDelayed: 1.5
+      textContent: GuidePartners01_04
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u70B9\u51FB\u52A0\u53F7 \u70B9\u51FB\u8FDB\u884C\u9080\u8BF7"
+      panelName: EventPartnerMiningPanel
+      buttonPath: EventPartnerMiningPanel/root/btn_partner1/empty/icon_head
+      popupNode: 
+      highlightedNode:
+      - EventPartnerMiningPanel/root/btn_partner1/empty/icon_head
+      assetReference:
+        m_AssetGUID: 2b351562daeb9fa429679f06d3350361
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -350}
+      anchorPath: EventPartnerMiningPanel/root/btn_partner1/empty/icon_head
+      textDelayed: 0.5
+      textContent: GuidePartners01_03
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 3
+  - Description: "\u5F39\u73E0\u65B0\u624B\u5F15\u5BFC"
+    groupName: 74
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 4-6
+    guidanceDefines:
+    - Description: "\u4E0B\u62C9\u6309\u94AE\u6765\u53D1\u5C04\u5F39\u73E0"
+      panelName: EventPinballPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 6f1f8e28e8bd8974398c4fd5b5e7ed70
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 150}
+      anchorPath: root/icon_pinball
+      textDelayed: 1
+      textContent: GuidePinball01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u624B\u52BF"
+      panelName: EventPinballPanel
+      buttonPath: FakeFiringPin/image
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5E78\u8FD0\u5361\u724C\u65B0\u624B\u5F15\u5BFC"
+    groupName: 78
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 8-4
+    guidanceDefines:
+    - Description: "\u7B80\u5355\u4ECB\u7ECD\u4E00\u4E0B\u8FD9\u4E2A\u6D3B\u52A8\uFF0C"
+      panelName: EventLuckyCardsPanel
+      buttonPath: EventLuckyCardsPanel/root/npc/btn_select/btn_green
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 0c369437a0942ea45a217fa01a41833f
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0.75
+      textContent: GuideLuckyCard01_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.75
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u9009\u62E9\u5956\u52B1"
+      panelName: EventLuckyCardsPanel
+      buttonPath: EventLuckyCardsPanel/root/npc/btn_select/btn_green
+      popupNode: 
+      highlightedNode:
+      - EventLuckyCardsPanel/root/npc/btn_select/btn_green
+      assetReference:
+        m_AssetGUID: 6b57f40a194492c4a81248fe5fb96a5d
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 0.3
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: EventLuckyCardsPanel/root/npc/btn_select/btn_green
+      textDelayed: 1.25
+      textContent: 'GuideLuckyCard01_02 '
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.25
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 0
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 1
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u7A7A\u767D\u5904\u5F00\u59CB\u6D17\u724C"
+      panelName: EventLuckyCardsPanel
+      buttonPath: EventLuckyCardsPanel/root/Guidance
+      popupNode: 
+      highlightedNode:
+      - EventLuckyCardsPanel/root/npc/btn_select/btn_green
+      assetReference:
+        m_AssetGUID: 3e9c26b860813b34f8b803953f859cc2
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 1
+      hollowedType: 0
+      maskRadius: 10
+      maskDelayed: 0.3
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 1.75
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1.75
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 2
+    - Description: "\u544A\u8BC9\u73A9\u5BB6\u4EE3\u5E01\u6D88\u8017"
+      panelName: EventLuckyCardsPanel
+      buttonPath: EventLuckyCardsPanel/root/multiplier/cost
+      popupNode: 
+      highlightedNode:
+      - EventLuckyCardsPanel/root/multiplier/cost
+      assetReference:
+        m_AssetGUID: 96e0de31f8bbff642ada5eda3f89ca27
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 3.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -120}
+      anchorPath: EventLuckyCardsPanel/root/multiplier/cost
+      textDelayed: 4
+      textContent: GuideLuckyCard01_04
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u70B9\u51FB\u7FFB\u724C"
+      panelName: EventLuckyCardsPanel
+      buttonPath: EventLuckyCardsPanel/root/card/card5
+      popupNode: 
+      highlightedNode:
+      - EventLuckyCardsPanel/root/card/card5
+      assetReference:
+        m_AssetGUID: 02c7d289367309749b320102b3dbe6f4
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 0.3
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 250}
+      anchorPath: EventLuckyCardsPanel/root/card/card5
+      textDelayed: 1
+      textContent: GuideLuckyCard01_05
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 1
+      JumpIndex: 4
+    - Description: "\u6BCF\u7FFB\u4E00\u6B21\u724C\uFF0C\u6240\u9700\u8981\u7684\u5E78\u8FD0\u5E01\u5C31\u4F1A\u589E\u52A0\u76F4\u81F3\u83B7\u5F97\u4F60\u7684\u5FC3\u613F\u5956\u54C1 "
+      panelName: EventLuckyCardsPanel
+      buttonPath: EventLuckyCardsPanel/root/multiplier/cost
+      popupNode: 
+      highlightedNode:
+      - EventLuckyCardsPanel/root/multiplier/cost
+      assetReference:
+        m_AssetGUID: bcd6be9bb796c584787a02816629cac6
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 2
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -120}
+      anchorPath: EventLuckyCardsPanel/root/multiplier/cost
+      textDelayed: 2.25
+      textContent: GuideLuckyCard01_06
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u76EE\u6807\u5956\u52B1\u6D3B\u52A8\u65B0\u624B\u5F15\u5BFC"
+    groupName: 82
+    TriggerConditionsType: 12
+    TriggerConditionsParameter: 4
+    guidanceDefines:
+    - Description: "\u9493\u4E0A\u9C7C\u540E\u5F15\u5BFC\u73A9\u5BB6\u70B9\u5F00\u76EE\u6807\u5956\u52B1\u6D3B\u52A8"
+      panelName: HomePanel
+      buttonPath: HomePanel/safearea/MiddlePanel/btn_bubble_task
+      popupNode: 
+      highlightedNode:
+      - HomePanel/safearea/MiddlePanel/btn_bubble_task
+      assetReference:
+        m_AssetGUID: b561139f0829044429d5eab06b5efb99
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 5
+      maskDelayed: 3
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 3.25
+      textContent: GuideCollectingTarget_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 4
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u6587\u5B57\uFF1A\u9493\u4E0A\u6307\u5B9A\u7684 \u9C7C\u53EF\u4EE5\u83B7\u5F97\u4E30\u5BCC\u7684\u5956\u52B1"
+      panelName: FishingTargetPopupPanel_4001
+      buttonPath: FishingTargetPopupPanel_4001/root/target_reward/bg_bar_1
+      popupNode: 
+      highlightedNode:
+      - FishingTargetPopupPanel_4001/root/target_reward/btn_icon/reward/icon
+      - FishingTargetPopupPanel_4001/root/target_reward/bg_bar_1
+      - FishingTargetPopupPanel_4001/root/target_reward/btn_reward/rewardx2/reward1
+      - FishingTargetPopupPanel_4001/root/target_reward/btn_reward/rewardx2/reward2
+      - FishingTargetPopupPanel_4001/root/target_reward/btn_reward/grand_reward
+      assetReference:
+        m_AssetGUID: c9b2389684a4fcb4e836a320be8c16fe
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 1
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 300}
+      anchorPath: FishingTargetPopupPanel_4001/root/target_reward/bg_bar_1
+      textDelayed: 0.75
+      textContent: GuideCollectingTarget_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "1v1\u65B0\u624B\u5F15\u5BFC"
+    groupName: 84
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 5-1
+    guidanceDefines:
+    - Description: "\u73B0\u5728\u4F60\u53EF\u4EE5\u548C\u5176\u4ED6\u73A9\u5BB6\u6BD4\u8D5B\u9493\u9C7C\u4E86"
+      panelName: EventFishingDuelPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: e41bd3b20286a374093795aae86b4ef3
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 5
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 2
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 1.25
+      textContent: GuideDuel_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u6BD4\u8D5B\u80DC\u5229\u80FD\u83B7\u5F97\u5956\u676F\u548C\u4EE3\u5E01"
+      panelName: EventFishingDuelPanel
+      buttonPath: EventFishingDuelPanel/root/MiddlePanel/reward/layout_reward/reward1
+      popupNode: 
+      highlightedNode:
+      - EventFishingDuelPanel/root/MiddlePanel/reward
+      assetReference:
+        m_AssetGUID: 18c5fab180949bc4b96884ef18d9e182
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 50}
+      anchorPath: EventFishingDuelPanel/root/MiddlePanel/bottom/btn_confirm/btn_green
+      textDelayed: 0.75
+      textContent: GuideDuel_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u8FD9\u662F\u4F60\u73B0\u5728\u7684\u6BB5\u4F4D\uFF0C\u83B7\u5F97\u66F4\u591A\u5956\u676F\u6765\u63D0\u5347"
+      panelName: EventFishingDuelPanel
+      buttonPath: EventFishingDuelPanel/root/MiddlePanel/rank
+      popupNode: 
+      highlightedNode:
+      - EventFishingDuelPanel/root/MiddlePanel/rank
+      assetReference:
+        m_AssetGUID: b8b841a7b5b797a478584325fdaeca4e
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 5
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 650}
+      anchorPath: EventFishingDuelPanel/root/MiddlePanel/bottom/btn_confirm/btn_green
+      textDelayed: 0.75
+      textContent: GuideDuel_03
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u4EE3\u5E01\u53EF\u4EE5\u5728\u5546\u5E97\u91CC\u8D2D\u4E70\u5546\u54C1"
+      panelName: EventFishingDuelPanel
+      buttonPath: EventFishingDuelPanel/root/MiddlePanel/bottom/btn_advert
+      popupNode: 
+      highlightedNode:
+      - EventFishingDuelPanel/root/MiddlePanel/bottom/btn_advert
+      assetReference:
+        m_AssetGUID: 134da318ff31a9a4b9c9129a0c97513a
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 80
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 250}
+      anchorPath: EventFishingDuelPanel/root/MiddlePanel/bottom/btn_confirm/btn_green
+      textDelayed: 0.75
+      textContent: GuideDuel_04
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5272\u8349\u5BFB\u5B9D\u5F15\u5BFC"
+    groupName: 101
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 7-6
+    guidanceDefines:
+    - Description: "\u5C55\u793A\u5956\u52B1\u83B7\u5F97"
+      panelName: EventMowForTreasurePanel
+      buttonPath: EventMowForTreasurePanel/root/target
+      popupNode: 
+      highlightedNode:
+      - EventMowForTreasurePanel/root/target
+      assetReference:
+        m_AssetGUID: 7064702a2b6cdf949a7ed6fd9402a0be
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 200
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -150}
+      anchorPath: EventMowForTreasurePanel/root/target
+      textDelayed: 0.75
+      textContent: GuideMow_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u7194\u7089\u953B\u9020\u5F15\u5BFC-\u7B2C\u4E00\u5173"
+    groupName: 102
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 4-16
+    guidanceDefines:
+    - Description: "\u5C55\u793A\u4E00\u4E0B\u5173\u5361\u9700\u8981\u7684\u6750\u6599"
+      panelName: EventBlockVikingPanel
+      buttonPath: EventBlockVikingPanel/root/TargetObject/CollectObject
+      popupNode: 
+      highlightedNode:
+      - root/TargetObject/CollectObject/CollectList
+      assetReference:
+        m_AssetGUID: 8427515544bf3cb4799d04d2ebc469f0
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 20
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -200}
+      anchorPath: root/TargetObject/CollectObject
+      textDelayed: 0.75
+      textContent: GuideBlock_01
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5C55\u793A\u4E00\u4E0B\u5173\u5361\u91CC\u7684\u6750\u6599"
+      panelName: EventBlockVikingPanel
+      buttonPath: root/EventBlockTablePanel/Guidance/Guide_01_region
+      popupNode: 
+      highlightedNode:
+      - root/EventBlockTablePanel/Guidance/Guide_01_region
+      assetReference:
+        m_AssetGUID: a6beffb43bfd572418e82f19b1e633b1
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 20
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -150}
+      anchorPath: root/EventBlockTablePanel/Guidance/Guide_01_region
+      textDelayed: 0.75
+      textContent: GuideBlock_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "Bossfight\u73A9\u5BB6\u53D7\u51FB\u65F6\u89E6\u53D1"
+    groupName: 105
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 4-12
+    guidanceDefines:
+    - Description: "\u544A\u8BC9\u73A9\u5BB6boss\u653B\u51FB\u95F4\u9694"
+      panelName: EventBossFightUnderseaPanel
+      buttonPath: root/p_btn_fight_info
+      popupNode: 
+      highlightedNode:
+      - root/p_btn_fight_info
+      assetReference:
+        m_AssetGUID: 783546704a4bcde41b961e159c7667f5
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 500
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: -200}
+      anchorPath: root/p_btn_fight_info
+      textDelayed: 1.25
+      textContent: GuideBossFight_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u70B9\u51FB\u5F39\u7A97"
+      panelName: EventBossFightUnderseaPanel
+      buttonPath: root/title/p_btn_questionmark
+      popupNode: 
+      highlightedNode:
+      - root/title/p_btn_questionmark
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 20
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0.5
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.25
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5BF9\u5BF9\u78B0\u65B0\u624B\u5F15\u5BFC"
+    groupName: 107
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 4-13
+    guidanceDefines:
+    - Description: "\u70B9\u51FB\u628A\u5B83\u7FFB\u5F00"
+      panelName: EventMatchEasterPanel
+      buttonPath: EventMatchEasterPanel/root/ItemList/Shelf_0/list/item_0/btn
+      popupNode: 
+      highlightedNode:
+      - EventMatchEasterPanel/root/ItemList/Shelf_0/list/item_0/btn
+      assetReference:
+        m_AssetGUID: 6692210ab6b6d6744abb787da196e76f
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 225
+      maskDelayed: 1.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 1.75
+      textContent: GuideMatch_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 2
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u70B9\u51FB\u4E0B\u4E00\u4E2A"
+      panelName: EventMatchEasterPanel
+      buttonPath: EventMatchEasterPanel/root/ItemList/Shelf_0/list/item_1/btn
+      popupNode: 
+      highlightedNode:
+      - EventMatchEasterPanel/root/ItemList/Shelf_0/list/item_1/btn
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 225
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 200}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 0.75
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "ops,\u4ED6\u4EEC\u770B\u8D77\u6765\u4E0D\u5339\u914D\uFF0C\u8BA9\u6211\u4EEC\u91CD\u65B0\u8BD5\u4E00\u8BD5"
+      panelName: EventMatchEasterPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: 09fc6935fbb6f5d4f86120d74c996a59
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 225
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 0.75
+      textContent: GuideMatch_02
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u70B9\u51FB\u4E0B\u4E00\u4E2A"
+      panelName: EventMatchEasterPanel
+      buttonPath: EventMatchEasterPanel/root/ItemList/Shelf_1/list/item_0/btn
+      popupNode: 
+      highlightedNode:
+      - EventMatchEasterPanel/root/ItemList/Shelf_1/list/item_0/btn
+      assetReference:
+        m_AssetGUID: 193ad9e3c2708364ebaa0b5eda78be56
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 225
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 100}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 0.75
+      textContent: GuideMatch_03
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u70B9\u51FB\u4E0B\u4E00\u4E2A"
+      panelName: EventMatchEasterPanel
+      buttonPath: EventMatchEasterPanel/root/ItemList/Shelf_0/list/item_0/btn
+      popupNode: 
+      highlightedNode:
+      - EventMatchEasterPanel/root/ItemList/Shelf_0/list/item_0/btn
+      assetReference:
+        m_AssetGUID: c6eb09f8d6ba7ea4b866873572890a56
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 225
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 0.75
+      textContent: GuideMatch_05
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u8FD9\u56DE\u5BF9\u4E86\uFF0C\u76F8\u540C\u7684\u4F1A\u6D88\u9664\uFF0C\u6D88\u9664\u6240\u6709\u8FDB\u5165\u4E0B\u4E00\u5173"
+      panelName: EventMatchEasterPanel
+      buttonPath: 
+      popupNode: 
+      highlightedNode: []
+      assetReference:
+        m_AssetGUID: dce1f137355b380438b1fb3686362bc8
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 225
+      maskDelayed: 1
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 1.25
+      textContent: GuideMatch_04
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5BF9\u5BF9\u78B0\u5154\u5B50\u5F15\u5BFC"
+    groupName: 110
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u7FFB\u5230\u4E86\u5154\u5B50\uFF0C\u60CA\u559C\uFF1F"
+      panelName: EventMatchEasterPanel
+      buttonPath: root/Guidance
+      popupNode: 
+      highlightedNode:
+      - root/Guidance
+      assetReference:
+        m_AssetGUID: ffa3fb6846a916746b35f00a27f8c38a
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 225
+      maskDelayed: 0.75
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 1
+      textContent: GuideMatch_06
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 1
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5BF9\u5BF9\u78B0\u7B2C2\u53EA\u5154\u5B50\u5F15\u5BFC"
+    groupName: 111
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: "\u60CA\u559C\uFF01"
+      panelName: EventMatchEasterPanel
+      buttonPath: root/Guidance
+      popupNode: 
+      highlightedNode:
+      - root/Guidance
+      assetReference:
+        m_AssetGUID: e7ed3c854e65e7b4faf5ae02e07fbf26
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 1
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 200}
+      anchorPath: EventMatchEasterPanel/root/icon_ticket/btn_add
+      textDelayed: 3.25
+      textContent: GuideMatch_07
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 1
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u8D85\u591A\u5F39\u73E0\u5F15\u5BFC"
+    groupName: 108
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 4-14
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u70B9\u51FB\u6309\u94AE"
+      panelName: EventPinballUncountableCowboyPanel
+      buttonPath: GuidancePanel/Hollowed
+      popupNode: 
+      highlightedNode:
+      - GuidancePanel/Hollowed
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0.5
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 0}
+      anchorPath: 
+      textDelayed: 0
+      textContent: 
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u6247\u8033\u5149\u65B0\u624B\u5F15\u5BFC"
+    groupName: 112
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: 
+    guidanceDefines:
+    - Description: " \u901A\u8FC7\u9493\u9C7C\u8F70\u70B8\u548C\u523A\u9C7C\u6765\u83B7\u53D6\u7F50\u5934\u653B\u51FB\u4F60\u7684\u5BF9\u624B"
+      panelName: HomePanel
+      buttonPath: HomePanel/DownMiddlePanel/btn_play
+      popupNode: 
+      highlightedNode:
+      - HomePanel/DownMiddlePanel/btn_play
+      assetReference:
+        m_AssetGUID: 9673ad6868023fa4196689304b3873a6
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 0
+      hollowedType: 1
+      maskRadius: 0
+      maskDelayed: 0
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 300}
+      anchorPath: HomePanel/DownMiddlePanel/btn_play
+      textDelayed: 0.25
+      textContent: GuideSlap_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 
+      isDelayedClick: 1
+      clickDelayed: 0.5
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u5FEB\u901F\u81EA\u52A8\u5EFA\u9020"
+    groupName: 113
+    TriggerConditionsType: 9
+    TriggerConditionsParameter: Fish_02
+    guidanceDefines:
+    - Description: "\u5F15\u5BFC\u73A9\u5BB6\u8FDB\u884C\u957F\u6309\u5FEB\u901F\u5EFA\u9020"
+      panelName: CampPanel
+      buttonPath: CampPanel/safearea/DownPanel/btn_construct
+      popupNode: 
+      highlightedNode:
+      - CampPanel/safearea/DownPanel/btn_construct
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 400}
+      anchorPath: CampPanel/safearea/DownPanel/btn_construct
+      textDelayed: 0.25
+      textContent: GuideFastAutoBuild_01
+      isFinger: 1
+      fingerType: 1
+      holdTime: 0.6
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+  - Description: "\u7838\u5C0F\u732A"
+    groupName: 114
+    TriggerConditionsType: 21
+    TriggerConditionsParameter: 7-7
+    guidanceDefines:
+    - Description: "\u70B9\u51FB\u7269\u54C1\u628A\u5B83\u7838\u574F"
+      panelName: EventSmashScrapPanel
+      buttonPath: EventSmashScrapPanel/root/itemList/EventSmashScrapItem_05
+      popupNode: 
+      highlightedNode:
+      - EventSmashScrapPanel/root/itemList/EventSmashScrapItem_05
+      assetReference:
+        m_AssetGUID: 8b63ad755048ce74ab01f70353fc13ad
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 700}
+      anchorPath: root/btn_smash_all
+      textDelayed: 0.25
+      textContent: GuideSmash_01
+      isFinger: 1
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 1
+      completeType: 2
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F53\u4F60\u6709\u8DB3\u591F\u6570\u91CF\u4EE3\u5E01\u65F6\uFF0C\u70B9\u51FB\u6309\u94AE\u4E00\u6B21\u6027\u5168\u90E8\u6E05\u9664\uFF01"
+      panelName: EventSmashScrapPanel
+      buttonPath: EventSmashScrapPanel/root/icon_ticket
+      popupNode: 
+      highlightedNode:
+      - EventSmashScrapPanel/root/icon_ticket
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 0
+      maskRadius: 20
+      maskDelayed: 3
+      maskScale: 1
+      textBoxType: 0
+      pos: {x: 0, y: 250}
+      anchorPath: 
+      textDelayed: 3.25
+      textContent: 
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0
+    - Description: "\u5F53\u4F60\u6709\u8DB3\u591F\u6570\u91CF\u4EE3\u5E01\u65F6\uFF0C\u70B9\u51FB\u6309\u94AE\u4E00\u6B21\u6027\u5168\u90E8\u6E05\u9664\uFF01"
+      panelName: EventSmashScrapPanel
+      buttonPath: root/btn_smash_all
+      popupNode: 
+      highlightedNode:
+      - root/btn_smash_all
+      assetReference:
+        m_AssetGUID: 14a4ce5a24a763642a4404de52a5a4fd
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_EditorAssetChanged: 0
+      maskType: 2
+      hollowedType: 1
+      maskRadius: 150
+      maskDelayed: 0.25
+      maskScale: 1
+      textBoxType: 3
+      pos: {x: 0, y: 250}
+      anchorPath: root/btn_smash_all
+      textDelayed: 0.5
+      textContent: 'GuideSmash_02 '
+      isFinger: 0
+      fingerType: 0
+      holdTime: 0
+      fingerRotate: 0
+      fingerDelayed: 0
+      completeType: 1
+      completeTypeParameter: 0
+      isDelayedClick: 1
+      clickDelayed: 0
+      isOutHide: 0
+      outHideDelayed: 0
+      isAutoNext: 1
+      hideRootPath: 
+      endAutoShow: 0
+      showRootPath: 
+      isKey: 0
+      JumpIndex: 0

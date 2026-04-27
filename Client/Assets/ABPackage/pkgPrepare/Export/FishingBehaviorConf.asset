@@ -1,0 +1,580 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7b6b86513a4c9543b2540088edb61aa, type: 3}
+  m_Name: FishingBehaviorConf
+  m_EditorClassIdentifier: 
+  RodRotationOffset: 3
+  zRotationRodParam: 1
+  zRotationRodOffset: 0
+  yRotationRodParam: 0.75
+  yRotationRodOffset: 0
+  xPosRodParam: 2.15
+  xPosRodOffset: 0
+  xRotationHandParam: 1
+  yRotationHandParam: 1
+  zRotationHandParam: 1
+  zAngelParam: -0.1
+  zAngelMax: 1
+  struggleTime: 10
+  force: 1.5
+  zeroPointForce: 1.5
+  clickAddForce: 0.35
+  clickAddTmer: 0.25
+  holdTimer: 1
+  cameraDrawingOffset: 93
+  flashDrawingRefluxAngel: 93
+  rodEnterMapDelay: 2
+  rodSpidleTime: 4.5
+  rodSpidle: 0.15
+  reelingSpeed: 20
+  comebackTimeUpperLimit: 1.85
+  reelCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reelingToPullLength: 9.25
+  fishingRodDisappearsPulling: 0.3
+  fishingRodDisappearsPullingSp: 1.5
+  lineHeight: 8
+  lineMoveToTopTime: 0.9
+  lineHoldTopTime: 0
+  lineMoveToMidTime: 0.8
+  jumpScaleTime: 0.5
+  jumpDuration: 1.2
+  timeStartScale: 0.5
+  timeEndScale: 1
+  timeScaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.25
+      value: 0.3
+      inSlope: -0.016072107
+      outSlope: -0.016072107
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.2576736
+    - serializedVersion: 3
+      time: 0.4
+      value: 0.3
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.75
+      value: 1
+      inSlope: 0.0000012901203
+      outSlope: 0
+      tangentMode: 65
+      weightedMode: 0
+      inWeight: 0.36960676
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  caughtFishDelayTime: 0.5
+  caughtFishHideLineTime: 2.075
+  rodAppearDelay: 0
+  cameraResetDelay: 0.4166
+  audioDelay: 1.0166
+  flyToWaterTime: 1.75
+  flyForwardCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  flyDownCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.17784259
+    - serializedVersion: 3
+      time: 0.25
+      value: 0.0625
+      inSlope: 0.5
+      outSlope: 0.5
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.25
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.75
+      value: 0.5625
+      inSlope: 1.4500002
+      outSlope: 1.4500002
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9
+      value: 0.81
+      inSlope: 1.7749999
+      outSlope: 1.7749999
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1.8999995
+      outSlope: 1.8999995
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  fishFreeControlTime: 1.033
+  fishApproachingZRatio: 0.66
+  flyDistance: 70
+  waitingDistance: 30
+  waitingLineDrawMinTime: 1
+  waitingLineDrawMaxTime: 1.5
+  waitingMinTime: 1
+  waitingMaxTime: 2
+  waitingPlay: 0.15
+  damageProtectionTime: 0.5
+  piercingTime:
+  - 0.35
+  - 0.45
+  - 0.6
+  piercingTimeScaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.031584065
+    - serializedVersion: 3
+      time: 0.2
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.45
+      value: 0.1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.27891144
+      outWeight: 0.24839664
+    - serializedVersion: 3
+      time: 0.75
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  PiercingAnimExitTime:
+  - 0.3
+  - 0.4
+  - 0.6
+  piercingFishmMoveZ: 20
+  piercingSpTimeScaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.031584065
+    - serializedVersion: 3
+      time: 0.05
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.25
+      value: 0.1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  speedHpCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.6
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.3
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  turnTime: 1
+  bigFishSwimSpeed: 22.5
+  bigFishSwimAppearInterval: 40
+  shockCount: 2
+  bigFishEatSpeed: 30
+  bigFishEatTime: 0.75
+  UIEatExitTime: 0.35
+  UIEatEndTime: 2.166
+  eatFishActionDelay: 0.33
+  eatenFishVanishedDelay: 0.966
+  rodApearDelay: 1.5
+  rodDrawingForceMaxDelay: 1.76
+  fishSwimmingDelay: 2
+  fishSwimmingToMapTime: 1
+  aniEatExitTime: 3
+  aniEatEndTime: 0.1
+  darknessTimeDelay: 1.6
+  fishbosseatingTime:
+  - 1.99
+  - 2.16
+  - 1.99
+  timeEatStartScale: 0
+  timeEatEndScale: 0.16
+  timeEatMinScale: 0.15
+  timeEatScaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.034013618
+    - serializedVersion: 3
+      time: 0.07
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.2
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.35
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.65
+      value: 1
+      inSlope: -0.016072107
+      outSlope: -0.016072107
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.2576736
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.06802719
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  maxComboTipFadeTime: 0.1
+  maxComboFxFadeTime: 0.1
+  rodFailResetTime: 0.5
+  blurDelay: 0.2
+  blurDistanceZ: 4
+  supplyDropPlaneFlyTime: 5
+  supplyDropPlaneStartPos: {x: 0, y: 100, z: 50}
+  supplyDropPlaneEndPos: {x: 0, y: 100, z: 1500}
+  supplyDropPlaneStartX:
+  - 30
+  - 45
+  supplyDropPlaneEndX:
+  - 0
+  - 15
+  supplyDropTitleDelay: 0
+  supplyDropCameraMoveDelay: 1
+  supplyDropAppearDelay: 0.2
+  supplyDropPackFlyStartRand: {x: 5, y: 10, z: -5}
+  supplyDropFlyTargetPos: {x: 0, y: -2.5, z: 40}
+  supplyDropFlyTargetRotationYRand:
+  - -25
+  - -15
+  supplyDropFlyTime: 1.5
+  supplyDropFlyCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  supplyDropFxSmokeDelay: 0.5
+  supplyDropPackIdleDelay: 1.5
+  supplyDropClaimDelay: 0.5
+  supplyDropOpenDelay: 0.133
+  supplyDropPackVanishDelay: 2
+  supplyDropContainerDelay: 0.133
+  supplyDropContainerFirstFlyRelativePos: {x: 0, y: 2.25, z: 0}
+  supplyDropContainerFirstFlyTime: 0.4
+  supplyDropContainerFirstFlyCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.75
+      value: 1.1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.925
+      value: 0.95
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  supplyDropContainerFlyPos: {x: -0.1, y: -0.3, z: 6}
+  supplyDropContainerFlyScale: 1
+  supplyDropContainerFlyTime: 0.5
+  supplyDropContainerFxDelay: 0.833
+  supplyDropVanishDelay: 1
+  supplyDropCameraBackDelay: 0.5
+  supplyDropContainerFlyCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

@@ -1,0 +1,4727 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UIBase
+  m_EditorClassIdentifier: 
+  m_GroupName: UIBase
+  m_Data:
+    m_SerializedData: []
+  m_GUID: ceae580d28a37c8498e1f6d8e0a6b57e
+  m_SerializeEntries:
+  - m_GUID: 007d653dcfa762447b969f3b83373cba
+    m_Address: Assets/AssetsPackage/UI/camp/icon_building_go.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 00be096e690ff00419b86a58334675c3
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_3_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0118f032a83921f488489d8cf58b38bf
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_fishingrodpanel_bg_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02b3998287322454785e767656127338
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_1_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0345c180a1bb02544bb8b63629c4c085
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_5_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 035e991e85f61aa4a83e15fb0fd6ee6a
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_dian_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 040c18447baae2d429fb7fcf77718746
+    m_Address: Assets/AssetsPackage/UI/aquarium/bg_aquarium_icon_circle_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04d71c9f10b761a4d988dbdeddd686ea
+    m_Address: Assets/AssetsPackage/Animation/material/glow_001_1_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0588de7fa3b932a459931a683102a93d
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 05ec5199538d17245af5449dd1746b5e
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_26.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06bd0625f04cfc640a04073443e3093a
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_bag_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06e30708d9174c245b434f4692810166
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_33.jpg
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0727f22c1092e944d9ea1503e9f3017f
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 074cf89928c92874c8de712c7335c186
+    m_Address: Assets/AssetsPackage/Animation/ui/CampPanel/CampPanel_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 07ce7193ee6cd464aafa9908a775ce2c
+    m_Address: Assets/AssetsPackage/UI/event_hunting/icon_event_hunting_gameplay.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 083a7e08e4cb60946a88c2974e6d67dc
+    m_Address: Assets/AssetsPackage/UI/map/bg_map_reward_mask.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 087305589bbf7bf4d9733886cb94c484
+    m_Address: Assets/AssetsPackage/UI/map/icon_star3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0917f425e15bef54fb65d7dd8e4b5cd1
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_battlepasspanel_unlock_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 09e04fa610c88784ba7fe382525def07
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepasspanel_unlock_06.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a318ae1c59f14d4d966441beb2341ec
+    m_Address: Assets/AssetsPackage/UI/rank/icon_rank_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b07d8e112542e74784a4f8f3aa94388
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_fishing_fishmutant_rage_glow_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0baab860e84883a4795691f35ca34b70
+    m_Address: Assets/AssetsPackage/Animation/ui/common/btn_green_saoguang_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0be1125dd033f3a4bbe7275622cbb606
+    m_Address: Assets/AssetsPackage/Animation/material/trail_013_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0be8722f03221084fa11eedc2015b22f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_09.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c50e70c82a774e4f82881d7b124c5ba
+    m_Address: Assets/AssetsPackage/Animation/texture/trail_013.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0de7c91c36b4cc244bf9c8d061ac937b
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_battlepasspanel_unlock_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ec76ff10af64d74db4511146cb00c83
+    m_Address: Assets/AssetsPackage/Animation/ui/common/popup_common_out.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ef8450811ab0f547a8f02ad5c4ae336
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f45e8dde27e2f540b8a3427e20b9786
+    m_Address: Assets/AssetsPackage/UI/common/btn_close.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f9dadbe10611a54eb30675312064151
+    m_Address: Assets/AssetsPackage/UI/common/icon_transfer.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 102e3255db193714094e3912b3ffdaec
+    m_Address: Assets/AssetsPackage/Animation/ui/CampPanel/CampPanel_show2.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10662d6077b16dc4a8d908a5ff7de757
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_DgXmasdig_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10941c519a670c844a950a03562e0fa9
+    m_Address: Assets/AssetsPackage/Animation/ui/CampPanel/CampPanel.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10a096d0174d6ff4b8999ef014d144b1
+    m_Address: Assets/AssetsPackage/UI/battlepass/bg_battlepass_purchase_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10f4c5613adbbd54fb56237f3292ca54
+    m_Address: Assets/AssetsPackage/UI/common/icon_item_locked.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 116da023e98c88240bda415367617257
+    m_Address: Assets/AssetsPackage/UI/reward/bg_hud_buff_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 118686e74547f6545a64fa93f236437d
+    m_Address: Assets/AssetsPackage/art/flare/2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1194b237f153ae840a1a9fd8c1d3bee6
+    m_Address: Assets/AssetsPackage/UI/event_hunting/icon_event_hunting.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 123b99e2594e1bc4caa81d9b4ae2aede
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 124eafec016dc754b9de4496bf3a1b8e
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_noise_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 126aa198aad9f1f4a917725eaf41d334
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingrewardpanel_glow_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 13028008ba2a98649bb445f6aa6c4d81
+    m_Address: Assets/AssetsPackage/UI/camp/icon_skyscraper.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 13559569ad90a674392b25381d4073e3
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bar_battle_yellow_45.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 13f1537ddf7ccc24bbb5e0ed5e4a97a5
+    m_Address: Assets/AssetsPackage/UI/common/icon_common_lock.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 156cd471f5a0c1c448a5790b25aa33b2
+    m_Address: Assets/AssetsPackage/UI/map/bar_map_reward.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15e3f7fa3ee321843a51e24bea722233
+    m_Address: Assets/AssetsPackage/Animation/material/effect_HomePanel_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15ff7aed3bbc5c7478ce46a8ce5b2fb0
+    m_Address: Assets/AssetsPackage/UI/shop/bg_tips_fish.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16065f5649771244f803bd4bca7528b5
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_challenge_road_flag_upgrade_lizi_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 162431f57ca1b6c41aeeffdc0843d632
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_57.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 163420b598b2a5943ac6fdfeeb37b4f4
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_18.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 166d9802046e7ca499abd2f6974c51aa
+    m_Address: Assets/AssetsPackage/UI/aquarium/icon_killed.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1682e9ae8b976ae469aec930170a514f
+    m_Address: Assets/AssetsPackage/UI/map/bg_map_reward_line.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1687ececbe9e74249b51c8a5f998f4cb
+    m_Address: Assets/AssetsPackage/UI/Activity/bg_fishingbox_tips_list.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16f00985d20543142976cce212bcbb49
+    m_Address: Assets/AssetsPackage/Animation/material/trail_010_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 175cb14012c06ed4fb4cd17917daa5b0
+    m_Address: Assets/AssetsPackage/art/fishingrodback/UI_fishingrodback.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17b7904e92046df4bbc672be952548b7
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_fishingrodpanel_bg_mask_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 180b77e078ef1ec439acab08ed19bdab
+    m_Address: Assets/AssetsPackage/UI/social/tab_social_normal_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1854ad5aa7a8c7e448cd3671143d7de8
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_out_bag.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18a83f151c3a9c24aa9599902aeddfc5
+    m_Address: Assets/AssetsPackage/UI/reward/bg_reward_vip_info.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18ad96e625059f04b8de510edb575d70
+    m_Address: Assets/AssetsPackage/Animation/ui/loading_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 191c7caff87d77346b85e46c261f2a88
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_trail_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19456270786c2ff4da50eb09835ae1c8
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_single_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19882e5966092e343a17a41c3b11c1d2
+    m_Address: Assets/AssetsPackage/UI/map/sp_map_img_select_light.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19ee429b2dbe6f34db54b9c9b292a4f7
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_fishingrewardpanel_glow_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a053e1d687262c4f81eac7fa89f47ba
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_out_batched.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a26ec4677b62d84b962fb830ca78002
+    m_Address: Assets/AssetsPackage/Animation/ui/RewardPopupPanel/album_complete.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1acd204c79b52ef458d34af587a9d6b2
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_3_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1add198643626bd40b63399c67aa2187
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_trail_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ae7568ce2c44804d8a81c72a3331968
+    m_Address: Assets/AssetsPackage/Animation/ui/common/reward_fishturntable_open.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b1107bb45b36734b940d882bdcda982
+    m_Address: Assets/AssetsPackage/UI/Activity/mask_fishingbox_title.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b4f9ec10cbb64f49bb7753c18ea917d
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bg_battle_bubble.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1be1d546af0733b46b512bd416901556
+    m_Address: Assets/AssetsPackage/UI/common/sp_common_selected_circle1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1be7dd9d1e1cc0944945a8daf01a4184
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_reward_fishcard_upgrade_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c4c3357a77d59a42a2470a7fc6d842d
+    m_Address: Assets/AssetsPackage/Animation/model/fx_mesh_fishingrodpanel_bg_mask_01.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c931e9f7dddefd41a176296f460c116
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_eventbreakdrill_stone_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1cf613e26b643754eb9ec4eda511fafc
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_eventbreakdrill_reward_popup_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1cff1387437d9674587eab052df3e706
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_reward_fishcard_upgrade_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d322f1d4ef0653439390f75801857b3
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel/fish_icon.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d764d3ad2b254a4e825fdb5b58328f7
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_mask_05.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d8eaa0663047a646999dac27738c23a
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_Item_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1df3cf9395fb34349a09a9aab8c6f212
+    m_Address: Assets/AssetsPackage/Animation/ui/common/popup_common_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ecf3e713e7111c44bf4ff056422daf0
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_10.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f426f06faae6f542846ca0d93f8d16b
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingRewardPanel/fail_UnderTension.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f9961778954085458d6131476fa03b6
+    m_Address: Assets/AssetsPackage/UI/common/btn_common_resource_add.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 205acc9951163cc498ef68899d929654
+    m_Address: Assets/AssetsPackage/Animation/ui/RewardPopupPanel/RewardPopupPanel_reward_shop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20bfdae9cc3fa3f41a1264aee51f1f3b
+    m_Address: Assets/AssetsPackage/UI/common/btn_more_exchange.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21c20e17b74747c42ae1456ba1afc543
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_middlepanel_bubble_saoguang_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21d527fac2eeeab4a85b3c5261fc8d75
+    m_Address: Assets/AssetsPackage/Animation/model/Object_001_vx.FBX
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22db44855539e8e4fa08e9296d84de49
+    m_Address: Assets/AssetsPackage/Animation/material/Object_043_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 236ddb8411c1169489e5f1061c6a07c9
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23890873ed1192349b54f675393e7e9e
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_info_6.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 239c7c8cc1e7f934fa9898a85cb3e1d9
+    m_Address: Assets/AssetsPackage/UI/common/icon_grade.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23bd784790c6bf14f9dde7a1f3712091
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_supplydrop_beilv_show_glow_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2476e23a193e52e44aec1dcfea6c7ebb
+    m_Address: Assets/AssetsPackage/UI/common/bg_common_tips_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24e14e7a13cb1bb4ba932c9a80e69e1d
+    m_Address: Assets/AssetsPackage/UI/camp/btn_building.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24ffa59056bb9a548a7ea80a67342cee
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 251c4ed6b24a8ab4fbf2c71909fd3adc
+    m_Address: Assets/AssetsPackage/art/fishingrodback/DEMO_PostProcessSettingsrod.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25243ae8e59c25546a2a42683db7cce1
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/reward_gain_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2531f4a614958ef4f93f5f47705b8f42
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_29.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2535ddb4cc9248b4ab26a5a33b7b02dc
+    m_Address: Assets/AssetsPackage/UI/grade/bg_fish_shallowsea.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 254d6a6cea15f9642b55622f47ae4eb2
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_28.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25b20c17a284ce84fb663cbad63fe583
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_6_glow_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 26b74aa22550300479cb65d02e14a27f
+    m_Address: Assets/AssetsPackage/Animation/ui/common/btn_change.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27f8a0195ce5afa4e91ce40c4dcdf8e3
+    m_Address: Assets/AssetsPackage/UI/common/bg_resource.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2852ca4f80662714ebd355a0527f2bcb
+    m_Address: Assets/AssetsPackage/Animation/ui/common/reward_common_close.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28b8e27da6f9b6640bc04d573e4649b0
+    m_Address: Assets/AssetsPackage/UI/social/icon_gift_invite.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29e5cbf6857e11a48bff490fdeba5d94
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_tips_3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29f5645aad7a8e848812c506f5ee46e3
+    m_Address: Assets/AssetsPackage/UI/common/bg_reward_popuppanel.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29f9bbc43137e37499d345223613b385
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepasspanel_unlock_07.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b00649ca96d1e245abe9810b5e78f62
+    m_Address: Assets/AssetsPackage/UI/rod/bg_rod_equipped.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b2fb9c68bac53849bf863e5e54651cc
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_6_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b3dbbe8829ad5842bcd13d019a7fb28
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_5_glow_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b40656152cf6f141bb69e3421f6dc47
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_bag_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2cf82c44e6210c84b90be2a6dfc3bd58
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_levelup_mask_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d7bd469fbc51d3419d1ab3e01596370
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_4.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2daa09e267041334ea2d7f2eef4c95c5
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepasspanel_unlock_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2db026e0a3434934a894d3f356187c76
+    m_Address: Assets/AssetsPackage/UI/map/arrow_map_attribute.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2dcaf4350c91bfb43b9cf5559a5e3161
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/FishingRewardPanel_qian_icon_feiru_vx.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e613887e0db27143bfedda4b918cbf8
+    m_Address: Assets/AssetsPackage/Animation/ui/common/tips_common_out.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ef6d88325c0fae4481478c355f98f4c
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_25.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fc9afbdf3ad4d44ebd202844e98a5a0
+    m_Address: Assets/AssetsPackage/Animation/ui/SupplyDrop/supplydropmultiplier_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30c5168f97628b94a8743fca69ff1e62
+    m_Address: Assets/AssetsPackage/UI/battle/bg_hud_btn_play.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30c6d7838251a484192041683a054587
+    m_Address: Assets/AssetsPackage/UI/settlement/bg_settlement_info.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 316f258adbf9b9d4b98224b5e0275e4d
+    m_Address: Assets/AssetsPackage/UI/guidance/arrow_guidance.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3272a9f28cb034b4d963a04b9931ac8c
+    m_Address: Assets/AssetsPackage/UI/battle/bg_battle_mid_hightlight.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32e5f4937f7ed5e4fb886659ec4bfa9b
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_single_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3398047cfaca8a64e94a3337cd28d84a
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardpopup_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34943e73f4bfbe643ab15760defcd5bf
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepass_saoguang_trail_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36411bfcad238964eaffabc988cedeaa
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepasspanel_unlock_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36ad9e26de9aedc40a3d1906c00f4b48
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_supplydrop_beilv_show_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38204a8f8675b064d96b02ddaeca2069
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardpopup_mask_17.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38a266dc695ca9a4d8120200a5af891c
+    m_Address: Assets/AssetsPackage/UI/settlement/bg_settlement_extra.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38e50fef00a89f6498e7258342c4f56c
+    m_Address: Assets/AssetsPackage/Fx/ani/fx_anim_camppanel_levelup_d_01.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39b477edb514d7144a213b368b2865b8
+    m_Address: Assets/AssetsPackage/UI/common/sp_tips_dot_nml.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b5a254a18668834abe661cb4fbfd4a5
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_14.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b63063a318a04c4b999437ccf4f9ce1
+    m_Address: Assets/AssetsPackage/UI/battle/btn_hud_battle_play.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3bba6757cc264fb4d9b0bf3889c0df14
+    m_Address: Assets/AssetsPackage/UI/battlepass/btn_battlepass.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c8b567e73779ad4bb0467331f695d10
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_fishingrodpanel_bg_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cd9f41a4434fdb4badb27a716f85b29
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_3_line_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cea90b70369fed48806f308ccacde8f
+    m_Address: Assets/AssetsPackage/UI/battle/sp_home_auto.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d0b023e59fac9c429d54f2505588504
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishinginfo_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d19ae7098519d64db302b51694f5269
+    m_Address: Assets/AssetsPackage/UI/rod/bar_rod_collection.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d4168f8048867b40bd29f1ba7a1d9a3
+    m_Address: Assets/AssetsPackage/UI/gift/bar_gift_piggybank.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d51c00a299a2574fa05ed181be48a95
+    m_Address: Assets/AssetsPackage/UI/rank/icon_rank_3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3db848582a06f064a88042957e4b8275
+    m_Address: Assets/AssetsPackage/UI/settlement/icon_settlement_warn.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3e14a7345def82a478339a863cb1664c
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_out_bag_batched.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3e248fd9410158b448c7c4e53887d236
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingrewardpanel_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ef10b7980ed49842abc2b52c287c9ad
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_5_glow_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f0d4e9f1b6d2204997711f1e5681521
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_playergradeaquarium_nq_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f93db6551b23f44aa0f942633d3a978
+    m_Address: Assets/AssetsPackage/Animation/texture/trail_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fcd3d9450d5c0e4b9995269b3ab000a
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_batched_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40469f671421617459d148b7afb67314
+    m_Address: Assets/AssetsPackage/UI/minibp_fishcard/separate_icon_minibp_fishcard_box.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40b6aacfa6aa7524689805f9e8fdb668
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_026.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 416195d2719b8194b85433b121b6aee8
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/bubble_task.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42499f892939fd144b88cb14dff3eb38
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_5.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4275851e49e4126438e09b355e483c64
+    m_Address: Assets/AssetsPackage/UI/map/icon_star2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42feac40cd01cef408d6cb1f9748da91
+    m_Address: Assets/AssetsPackage/UI/rod/sp_rod_up_redpoint.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43ca3040a7db0604c9252ee93d90a9a6
+    m_Address: Assets/AssetsPackage/art/fishingrodback/UI_rodgiftback.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43e5c0692e7379047ae50bbd28651ee3
+    m_Address: Assets/AssetsPackage/UI/rod/bg_rod_dps_toast.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 440f7002150ed2146aa13b60c1d648df
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/xingxing_saoguang.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4450b698cf9bc0240abf90f197d238d2
+    m_Address: Assets/AssetsPackage/UI/loading/bg_loading_background.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 453aa255e4ce69944aef8c973ccd1dfe
+    m_Address: Assets/ABPackage/pkgUIRes/FXTextures/Fx_tex_noise_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 472982cf25615cc4786a1524a7e2c5e0
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_playergradeaquarium_mask_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48bf45f5b6002ad439a16f21ab209117
+    m_Address: Assets/AssetsPackage/Animation/model/fx_mesh_ui_rewardshopmoney_plane.FBX
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48d3147692a258f4a823a2a69ba0bca2
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardshopmoney_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48e441be297a29c419776d73ba6bc3fa
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_show_batched.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 490f9d4d5519a2241914c0e7986414c5
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_cashcrab.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a7c03e8703f02b4087c5c25a9115616
+    m_Address: Assets/AssetsPackage/Fx/textures/fx_tex_ui_fishingpanel_mask_07.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a954dca2ccba50489b3d8455ffb9551
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_fishingrodpanel_bg_mask_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a9e74aa9d6ab784ca19842ea47abbd0
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_fly.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b06d6be34cc6e54599197ca8ff42f27
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardpopup_mask_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ba4ce03b4ccffd4490e82633c08a15e
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_fly_batched.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4cb85dd2caa8ba64db9cfd7ca896a28b
+    m_Address: Assets/AssetsPackage/UI/common/btn_eventpartnermining_more.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d926222cbd9ed1458e0618400737334
+    m_Address: Assets/AssetsPackage/Animation/ui/top_area/top_area_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e1858d1163929c468d9698bbcc02d9c
+    m_Address: Assets/AssetsPackage/UI/camp/bar_camp_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4efb53b920efc4d4db360b765884744b
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/icon_battle_fish.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f13a345b34903a40be75b5f5f7b1d2b
+    m_Address: Assets/AssetsPackage/UI/common/bg_common_tab_1_sel.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f3924a6ef0be5746a58a910a5d409a7
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4fa5b2ab8eacc574ea976c448bed755c
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4facb3eeec1c6d049b0f01ca9ae15f73
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_fishingrodpanel_bg_mask_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4fc1e1a2689540a40b5a539a1288ae1d
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_RewardPopupPanel_mask_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50639f97a091ad245af2a74ffd4dbccf
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingRewardPanel/fail_OverTension.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51129d91cbaaec14fbfb4d413d5f7153
+    m_Address: Assets/AssetsPackage/UI/social/icon_social_more.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5135e34d7977c4f419c16f9899775f25
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/icon_fish_boss.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5148097f15f8ca640aca88930e4cd973
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingturntable_mask_10.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51750096ab11e0145941e8b5fb50b102
+    m_Address: Assets/AssetsPackage/UI/common/bg_item_tips.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5191e842781ce7745b7fd9018bdcb505
+    m_Address: Assets/AssetsPackage/Animation/ui/CampPanel/bubble_fix_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51d877dc1133763429f93deb5cc45b97
+    m_Address: Assets/AssetsPackage/Animation/ui/EventCommon/partnermining_redpoint_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 523006c49706f3c42ac74a4f24787a4f
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel_Advanced/icon_fish_fx_normal.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5288c0264b302c744a848942935035f5
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardpopup_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52d40df61c699d44c8605139fb9141a7
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_Item_show.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 536d65f4350c9f648a455f18b10e3420
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_supplydropgame_card_reward_big_lizi_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53a22008c9e0a994586844772a87f98f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_4_glow_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54710012a46b8d74da7094248f7361dd
+    m_Address: Assets/AssetsPackage/UI/battle/frame_battle_slider.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54a3fcc26a5831041b19ad960c2a8f89
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54de0741289b2454d9d1ffa33952df03
+    m_Address: Assets/AssetsPackage/UI/fishingduel/line_fishingduel_info.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55197b02916864a4897918ea31300112
+    m_Address: Assets/AssetsPackage/UI/loading/bg_loading_3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56e515cd630e0b64697c6a80286f1861
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_luckycards_wishprize_fly_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 576727dff7a451244a9e8c3b4ef515b4
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_32.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 576f8466014d5c94bb2666e45812f2bc
+    m_Address: Assets/AssetsPackage/UI/common/bg_common_tips.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57b038bb862c1e34898d731e33bd2829
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_fishingrewardpanel_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 581f6aebc75c13a48aef715a095b93eb
+    m_Address: Assets/AssetsPackage/UI/EventTargetPanel/separate_eventtarget_bg_nml.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58517e23baa3c604196719726b25e077
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardfly_show_single_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58cd06905d02dc54a8c41d67c2e81de0
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_eventbreakdrill_reward_show_glow_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 592cd9ebebcb6f64c97d6b159217987c
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_RewardPopupPanel_mask_08.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5946b6dc2fd1624408a23e6f6901d0ac
+    m_Address: Assets/AssetsPackage/Animation/ui/RewardPopupPanel/album_complete.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a9470830862d7c419ca01050fe0b4ee
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingturntable_noise_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b21280528937ae498d66b4f0e0cc1f9
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_mat_ui_fishingbox_glow_07.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b3ec8d642835d546bb4a5f9e741eb46
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_2_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c7a65673daa410449f381da5591c491
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_jurassicshootingdinosaur_glow_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5d60bcf60e92e694a90a319a582af366
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_line_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5da9e36d745b74342a973ce11b7473c7
+    m_Address: Assets/AssetsPackage/Animation/texture/Fx_tex_glow_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ea5007708155684b9e4f12c4465a48b
+    m_Address: Assets/AssetsPackage/UI/rod/sp_rod_selected.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f1093d68acec55488c45e885f103ea3
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel_Advanced/fx_anim_ui_fishingpanel_info_weakly_powerful.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60577b16f8afcfe49851fa704b3c5e9c
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 606f5265aaa0dd94cae1777457da5f6b
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_reward_fishcard_upgrade_noise_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 611eb429fc5d8a747a004da5621b2d8b
+    m_Address: Assets/AssetsPackage/UI/social/icon_link.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 615ffa3bbf0646f46938dd2566021978
+    m_Address: Assets/AssetsPackage/Animation/material/Object_002_b_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62bc0d84cb97ea54ea398c02b26834b1
+    m_Address: Assets/AssetsPackage/Animation/model/fx_mesh_rewardshop_glodcoin_01.FBX
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 637a7f4fd66054a4d8813b2e37b9d89a
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingTurntablePanel/effect_FishingTurntablePanel_loop.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 648343cbf6b9c0b409ee250f379fbca3
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_RewardPopupPanel_mask_14.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 649300cac4c9b884a9c374725e76eb3b
+    m_Address: Assets/AssetsPackage/UI/common/icon_square_select.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64a7412fcc3fc4448a446dd892891877
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_6_glow_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64fcf14a22211134bbe37e738b4f793c
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingRodPanel/star_enhance.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65201f4dd6d443a46902955d767af2b6
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rodpanel_fullstar_glow_lizi_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65a6aa4d6f0ce6743bb88e2a1b85e1bf
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_6_line_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6621c584cffc2b34aaa56c87f3bacdc4
+    m_Address: Assets/AssetsPackage/UI/minibp_fishcard/bg_minibp_fishcard_grade_special.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67bb0e1a9cbf8ad46811f66d61e7e32e
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 682b420a51acc58449b107c0ae483744
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_rayb.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68386a041e26ddf448e7114b156a4ff4
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_29.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 684f806ce00ef5340a28eb7ba37c6006
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_info_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68b754223fb806345808a6b688717dbd
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_17.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6912bc6a3247e924188ba7781dcc577c
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_redpoint_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6befddfc5c3d55740814de630c766dbc
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_042.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c11695fa509fea4d90cb040ad39ed7f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_fishingrewardpanel_glow_07.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c9645d8b30080941aa5a78596e40f8b
+    m_Address: Assets/AssetsPackage/UI/map/frame_map_list_mask.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d84b1f13c47727418120a4e4c6d8c53
+    m_Address: Assets/AssetsPackage/UI/battle/vx_battle_btn_guangquan.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e17ae1a88f495740b209fdea4aaa9d2
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/FishingRewardPanel.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e90107d6e954ae4c806afabd95bf336
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepass_saoguang_trail_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f35af82002d18a4bb76aab8de8e5817
+    m_Address: Assets/AssetsPackage/Fx/textures/fx_tex_common_circle_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f95f4cdd5aa29f4485d117f6e0a7dd4
+    m_Address: Assets/AssetsPackage/UI/map/sp_icon_empty.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fadedd21cc014147b24447d18d1d67a
+    m_Address: Assets/AssetsPackage/Fx/textures/fx_tex_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 704a5474ae557e34598467ee984f8a19
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7082e61b9a46c3040978b7490522114f
+    m_Address: Assets/AssetsPackage/Animation/material/effect_HomePanel_glow_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70aa0d557ae35414082d24ce2cbef94a
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_can_trailing_light_trail_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 710b4866128494248b999bd516014206
+    m_Address: Assets/AssetsPackage/UI/common/icon_loading.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7132990283f254c449e9b40296975c1a
+    m_Address: Assets/AssetsPackage/UI/camp/sp_camp_construct_bar.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71508335df2f10a44bacad00f4016aea
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_tips_6.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7280f773a7ed49c4eb7110426a2032b1
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_23.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 729a1cafc6c5c1b4e8df49fb119ebb1a
+    m_Address: Assets/AssetsPackage/Animation/material/Object_beilv_1_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72b451ac42de52442a90ee8030eea680
+    m_Address: Assets/AssetsPackage/UI/common/bg_common_tab_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72ba55d74b4a2834fa3468a890f7a24f
+    m_Address: Assets/AssetsPackage/UI/social/icon_btn_arrow.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72d967c880bf4e14ba8996c9e9f0292e
+    m_Address: Assets/AssetsPackage/Animation/texture/trail_010.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72fb47c5bfa427243940075adbdb598c
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_52.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73464fc9e63d5ff448a93a37ae0371c3
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/btn_hud_downpanel.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7434351e75ea6b9469b099b839ef0cb2
+    m_Address: Assets/AssetsPackage/UI/social/bg_social_list_myself.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 743f2b5f937024340beac91d16cffabf
+    m_Address: Assets/AssetsPackage/Animation/material/glow_001_3_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 746b1ab4eab5aff4c8efaf05a9c773b6
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_out.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74713ab04b140df46a1d3f38a4e706c2
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_55.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74df688d4eca69142a58f1675602a7d7
+    m_Address: Assets/AssetsPackage/Animation/ui/BattleJumpFont_Advanced/BattleFloatingNumber.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 750ca64560c169842840e1f6af8dfdd1
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/info_show_2.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 758b193c259d1794fba1cfb3189b9808
+    m_Address: Assets/AssetsPackage/Animation/texture/glow_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75bca789f583e0e44b947133cba7e729
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_tips_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77522ab48ae1ab84fa38c71f165dbbb9
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_can_trailing_light_star_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77546b6e2f3f625438d3d385d3d9014c
+    m_Address: Assets/AssetsPackage/UI/map/frame_map_kuang_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77b44d45241549342ae2c5ac809c3ee7
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_fishingrewardpanel_glow_06.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7948baa49f995a848a43c7e02c14758a
+    m_Address: Assets/AssetsPackage/Animation/material/effect_HomePanel_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a05e4b60232bda458bb8666a5dff3f4
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_012.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a63412c4e47c154da36ad5c9891620f
+    m_Address: Assets/AssetsPackage/Animation/ui/common/reward_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a8f6d3876ed5e34097bad8766915384
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_07.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b799092ec9a0eb4a9ac626a43475558
+    m_Address: Assets/AssetsPackage/Animation/ui/BattleJumpFont_Advanced/BattleFloatingNumber2Appear.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7bd1f00609a39114d993225fe9b17416
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_fishingrodpanel_bg_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7bd2a848766a5e94c8bee43b37eff8ef
+    m_Address: Assets/AssetsPackage/UI/social/bg_none.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7bea8af20e4692e4db953f0523717abe
+    m_Address: Assets/AssetsPackage/Fx/materials/materials_Advanced/fx_mat_ui_fishingpanel_glow_10.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c3073f07b7eec241a013cdfb1658ed7
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_37.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c500c0990dddac44b336782e4a647e1
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_15.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c5952fc151d0634098ef4936af82b87
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_4_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cb099416dde770418edb0b5bdbb4d12
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/bubble_task_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cf248aad7179d34d9559fff2ed65744
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_eventtarget_scene_noise_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d4abdab4036d5a428856cc06043defe
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_eventbreakdrill_reward_show_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d755e18f59588a43a610a14ad58fc17
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingturntable_smoke_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e53d82b24f08ba4a89988a466407368
+    m_Address: Assets/AssetsPackage/UI/camp/btn_camp_construct_normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e87d47bcf8d9b049a71bfdc77f94624
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardfly_fly_single_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f56fd24a632ee3408b95218804ca6b4
+    m_Address: Assets/AssetsPackage/UI/camp/bar_camp_3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f67e66a08cbaf84aa5253db2497cf7a
+    m_Address: Assets/AssetsPackage/art/fishingrodback/UI_fishingrodback_m.tga
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f8fac33dee6eff4bb815eda01d7f5d5
+    m_Address: Assets/AssetsPackage/UI/shop/icon_location.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 802ce0f8abaad544f87cba1179a0208d
+    m_Address: Assets/AssetsPackage/UI/camp/bar_camp_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80c9297e68b37094aaef57650075ebaf
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_fly_batched_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8145514a191cb0d419682903615ad472
+    m_Address: Assets/AssetsPackage/Animation/model/Object_002_vx.FBX
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81798dc06ac26a94ba81025b63db43d8
+    m_Address: Assets/AssetsPackage/Animation/material/star_001_2_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 835db3778ef932748aa28fee7e299067
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_fly_single_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83671b68c3e220042ab65f217fdc4fca
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_fisingboss_mask_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83ed58d192f9dbc4a8445a57ac00c5ff
+    m_Address: Assets/AssetsPackage/UI/shop/bg_shop_num.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 847fd2ef64d329a49b362cc54e25645b
+    m_Address: Assets/AssetsPackage/UI/social/icon_people_num.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 848fa4cbab9bdbb4880cb5532476d64c
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_eventbankheist_glow_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85470909a9e8240439c93ed16881f8d8
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_3choose1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85512f2e7e611d14d8b842415b0af358
+    m_Address: Assets/AssetsPackage/Animation/ui/common/reward_common_open.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85690a9f537774545863916d99b04120
+    m_Address: Assets/AssetsPackage/UI/battlepass/btn_battlepass_claim.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85d0e6b12c182084ab95040edf4538b1
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_30.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85d8c8d2704e60b449b20438e7baebda
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_5_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 862b7f48c95245947bd70db3d5264e3f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 864cd8d39c6ae4c4fb91b3fa86f8b134
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_bg_bar_show.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86651e7f54015cd46aeb988a1e15b7dc
+    m_Address: Assets/AssetsPackage/Animation/material/Object_003_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 877dbe90a99114c429935c5fad1f8288
+    m_Address: Assets/AssetsPackage/UI/gift/bubble_gift_piggybank_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 878f7e23bb93cdf4ba848eab47b3b118
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_reward_fishcard_upgrade_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87b102552b3c0474380b5a436c7b760d
+    m_Address: Assets/AssetsPackage/UI/mail/icon_mail_mail.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 883b30fa7a01f104ab68951fb7eeab49
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_energy_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 885a4ca17c2297e4da64ef0d7adce303
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/icon_battle_emoji_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8872a0c4810a73240a04ceb676c2e17b
+    m_Address: Assets/AssetsPackage/UI/rank/bg_event_rank_bar.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88d4570bb9dc7e146a45385a3ccda82b
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_noise_07.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88e63c741545e6a45973b09167d71b51
+    m_Address: Assets/AssetsPackage/UI/supplydrop/bg_supplydrop_info.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88e924dbdade94b4383a91a40b3911d8
+    m_Address: Assets/AssetsPackage/UI/map/icon_fish_card_level.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a2883241bd790346983349a41070bcc
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingTurntablePanel/effect_FishingTurntablePanel_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a33bc2ffd58eed478b579cfab889a05
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bar_fish_white.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8acdba49d605d0943a9f65971537fb5c
+    m_Address: Assets/AssetsPackage/UI/common/btn_info.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b4bc1725b9659e499ef2a38234cf2e4
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_eventbreakdrill_stone_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b81d3be9fedd8e4ebb2e1166accbd50
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_Item_up_loop_show.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8bf07190cf9e5dd489ec09cf6de2b388
+    m_Address: Assets/AssetsPackage/Animation/ui/common/claimed.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c2a4b06192338c45ad50b973d806a71
+    m_Address: Assets/AssetsPackage/Animation/material/Object_012_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c7d811a5889a64408ca1b0f43dac9a5
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_RewardPopupPanel_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ca80ac145dd8054da28a207e5e19047
+    m_Address: Assets/AssetsPackage/UI/common/bg_common_input.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d81b0d0807021b49adbae901fd28fbf
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_batched_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8da1e98fb429c5c4d93aab007e58b271
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingboss_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8dfe577c3da9b3345b725e4148d92add
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e7b9d1f95bc1f549b5144f2a427fa41
+    m_Address: Assets/AssetsPackage/Fx/materials/materials_Advanced/fx_mat_ui_fishingpanel_up_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f1c91db11e3ae54cb21aecf4c38a39d
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel/slider_normal_sub.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f2e8506183f75549a14f0d18b0474c4
+    m_Address: Assets/AssetsPackage/UI/shop/bg_shop_gift_hook.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f9108a8195b38940bd94dbd55677423
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_single_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 901a13bf1b87bfb4184bd40d7f0c86c2
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_fishingrodpanel_bg_triangle_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9074ad4b542463641b426a7764e0a07d
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_06.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90fdd47edd224a24d8a6201934ce40b8
+    m_Address: Assets/AssetsPackage/UI/camp/sp_camp_stage_selected.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 912391a21ae5ea34892b6e8686d20dfa
+    m_Address: Assets/AssetsPackage/UI/map/bar_map_reward_bg.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91f3451810175604dbc884c5744f0181
+    m_Address: Assets/AssetsPackage/UI/map/sp_icon_map_mask.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92c62b392e317f143becc5f52cee3ee7
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_can_trailing_light_trail_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92f2bf942c9130e4e9948312f0518104
+    m_Address: Assets/AssetsPackage/UI/common/sp_more_line.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 939885eeac36126409a1fde90a597181
+    m_Address: Assets/AssetsPackage/UI/rank/icon_rank_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 942430333676cf8459f8a2b60d53768e
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_4_glow_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 942be80f72f14d947907d91e1474caa1
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardpopup_mask_20.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94f1e7d55dd03664f9b8f980bd57e843
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepasspanel_unlock_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9502be7eef5f20b4f8fac4fbef4d7167
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/icon_battle_arrow.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 957aa69bef810bd49a0f946491417d50
+    m_Address: Assets/AssetsPackage/UI/social/icon_social_input_search.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95acedd2838ee87468613d497247fd3d
+    m_Address: Assets/AssetsPackage/art/fishingrodback/materials/UI_fishingrodback.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95bc8d8867771334b92a30741be3950b
+    m_Address: Assets/AssetsPackage/Animation/model/fx_mesh_fishingturntable_plane_02.FBX
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95d01b73551ba8641a4a2af7541c46ab
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepasspanel_unlock_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95f960346c3d7f648841a3f29a864bc0
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_eventbreakdrill_reward_popup_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96563bfe9de75c445ab2fbb167e4339e
+    m_Address: Assets/AssetsPackage/Animation/material/frame_reward_light3_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96f74c1d37f2067429d468964d4ac7fe
+    m_Address: Assets/AssetsPackage/Animation/ui/common/reward_transfer.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98168890322378142bf12246ace08b1f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_batched_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98c4f661c45cf484896eb4c5b03f2e20
+    m_Address: Assets/AssetsPackage/Animation/ui/CampPanel/clicked.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98c9768b6e6753245894442e7e9b6b44
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepass_saoguang_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9955e4db41cf6e1428d20254a602c7fa
+    m_Address: Assets/AssetsPackage/UI/camp/bar_camp_bg.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99af81234ae14334db26b58e5f185764
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardpopup_mask_12.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99c9ac2e0a63bee439f6f9856031ea7b
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_cash_mask_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99e401b93f4828745b1d8b0fb375a7c1
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_tips_5.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a51bcacf9a88d84d8f12d3108a888f9
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_eventbreakdrill_reward_show_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a5bd80efc5f412488d746604a5f5090
+    m_Address: Assets/AssetsPackage/UI/map/icon_star_empty.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a967db6740aa7d4bb9684278e32a728
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/rank_reward_change.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b64066e23b069a46ad70e6d69582f67
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_luckycards_wishprize_light_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c3a15d5376e4474b9f9cd74dced8f07
+    m_Address: Assets/AssetsPackage/UI/map/sp_map_reward_check.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9cc4b85badd61d5419b827c28762fcab
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_1_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d1039bb61c31c9478007eb6b7e51b7c
+    m_Address: Assets/AssetsPackage/UI/supplydrop/bg_supplydrop_popup.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e0cf040c23ad5d40a059c24f069a02c
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_info_4.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ea510336eed5fc40884974d43e0e4c8
+    m_Address: Assets/AssetsPackage/Animation/ui/SupplyDrop/supplydrop_show_2.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ff5933cbc6efda46b41b2a881c66d72
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a01fd9d2833733b49b59803a46110108
+    m_Address: Assets/AssetsPackage/Animation/ui/BattleJumpFont_Advanced/BattleFloatingNumber3Appear.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a024b3f6e5daf224faaf89a38d6c7675
+    m_Address: Assets/AssetsPackage/Animation/ui/RewardPopupPanel/reward.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a032237aac6d7024ead34f1d6484e0bb
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_Item_up_loop_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a042630deb4369d43bd676f71daeeaf4
+    m_Address: Assets/AssetsPackage/UI/loading/bg_loading_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0d2571a6efd57f44bf7c221e340f5e9
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/beilv_loop.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0e33d296d277ac49942df08eea0569f
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel_Advanced/fx_anim_ui_fishingpanel_piercing3.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a12bf8aa3727c4b4fba1e881fbcd1510
+    m_Address: Assets/AssetsPackage/UI/common/mask.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a15e140b88eeb1949a8d7341bb3fc6a2
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1679e53cb746504c977760bec2194bb
+    m_Address: Assets/AssetsPackage/Animation/ui/CampPanel/CampPanel_fade.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a224c02df99e0434a806901976dbc635
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_noise_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a29209aa7429c364b8a8b96e47db546a
+    m_Address: Assets/AssetsPackage/UI/minibp_fishcard/bg_minibp_fishcard_grade_nml.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2e69d34f8e45e54e90669a1c040fcef
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_08.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2e9c3490107a1649962b7fa75001e15
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_RewardPopupPanel_mask_07.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a364b65f69dd85848b60fda5233edb04
+    m_Address: Assets/ABPackage/pkgUIRes/FXTextures/Fx_tex_noise_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3651a2b18ad7634480378f4f56bb326
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/weigh_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a48bf0ef1b55fee4d9f4198b992ca67e
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingturntable_mask_13.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4ef60fd58f921843a1f59d9db277fc2
+    m_Address: Assets/AssetsPackage/UI/common/btn_more_copy.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a523ba528abbbec44a955ea3fc150b7c
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_battlepasspanel_unlock_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6423106c9a8c7143bd40bcb4ec98762
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_info_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6ee89b00be6adc48befc94a9bb053bc
+    m_Address: Assets/AssetsPackage/UI/turntable/btn_turntable_beilv.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7a31eadcbd48904881ffb3f700b0ad4
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bar_battle_45.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7f8eb37498db9142afaa2bc8a46ee98
+    m_Address: Assets/AssetsPackage/Animation/material/Object_009_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a84d03c70d7e2d34886754f302178ddd
+    m_Address: Assets/AssetsPackage/UI/common/bg_tips_white.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a91b33278c04a6c4dbe17b5ba8e5aaac
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a91bd2c5c016bf544a25af6c688cfbc4
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_40.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a946ead4c493b8c4b87e91569544b980
+    m_Address: Assets/AssetsPackage/Animation/texture/star_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9bddd2f8871aa14c81e4434bca693b2
+    m_Address: Assets/AssetsPackage/UI/map/bg_icon_map_mask.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9d7042121a868345992e17b657cc082
+    m_Address: Assets/AssetsPackage/UI/album/bg_player_head.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa8f101c659e1204cb3be73a1d66be43
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_38.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa957622c1afc994cba5dc468018918f
+    m_Address: Assets/AssetsPackage/UI/common/icon_new.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aac534847e6836e469e3315edc1b2b3a
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_fishingrodpanel_bg_mask_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aaf19b348fc3b5343b572f818c92e985
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bar_fish_red.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab7afa4853a20474ba30e1e294ff91bb
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_27.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abbc4d3b6fc60cb43b2c4718ee9a0cec
+    m_Address: Assets/AssetsPackage/UI/camp/bg_camp_construct_goal.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: acfd223576312604ebcac90a397048fa
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_010.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad1c539d7c6537f40a7e10607bb34f71
+    m_Address: Assets/AssetsPackage/UI/common/btn_green_small2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad4049f26a1cf244da15e05739321dee
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_battlepasspanel_unlock_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adc3f1e52590fc5448c915e449829316
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_6.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aeb0258e9d2f4aa4db65a4380650ef3b
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel_Advanced/fx_anim_ui_fishingpanel_fish_bubble.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af21a17a3e0fb704fab8c56b4e8d9900
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_turntable_mask_08.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af52a7e7f75ee5d45a8c11827c6c1892
+    m_Address: Assets/AssetsPackage/UI/guidance/sp_guidance_npc.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b03cf4e7296698e438d5e85e0e9355d5
+    m_Address: Assets/AssetsPackage/UI/shop/bg_shop_line.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b041fb5cc18f08e46bedf7b634590e1b
+    m_Address: Assets/AssetsPackage/UI/social/bg_chat_bubble_left.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b097dbe01c171a34f9e6250a9af857fd
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_009.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1a2faf9823eb86488fe88fcc34f599e
+    m_Address: Assets/AssetsPackage/Animation/ui/top_area/top_area.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1d346f639ae0b746aaa591ff67384a3
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_info_3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1e4a39be349049469ff1cec29286f1a
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/reward_gain.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2639122b9256a34fa268d5e57947fa2
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel/fish_icon_max.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2ab464a9f155de4bbc8287132a0be99
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_fishingrodpanel_bg_mask_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3df51702066a3848bc0736a526196bc
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_19.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b41240e10e625d145bfbd95ffa947daf
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bar_battle_lianji_45.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b44a9f9b70b177c468ae7c2850fdeb5d
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4745cb72c994594ba63fceccc7c6a07
+    m_Address: Assets/AssetsPackage/UI/aquarium/icon_hurt.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4dda625a78327447b52b72f50932cb7
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rodpanel_fullstar_glow_lizi_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b59db92254f094244b29ac7429e8c401
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_6_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6028c3fcfc247448908dd0a52c4ba87
+    m_Address: Assets/AssetsPackage/Animation/material/star_001_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b617e9b8ad8fa2147bc73882511fd7cf
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_4_glow_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b62f377dd5a71b54e8b7bdeb2d02f84c
+    m_Address: Assets/AssetsPackage/UI/common/sp_common_tips_arrow.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b68316decb069874084cb84f7dbf222f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_31.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6c575abc43592741ab705c925e3cb09
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_16.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b72400b5d1738e94a9aa7c9cd598adf0
+    m_Address: Assets/AssetsPackage/UI/battle/btn_hud_battle_play_pressed.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b735e39e6571f11468f0aaa7793ca2f7
+    m_Address: Assets/AssetsPackage/Animation/ui/BattleJumpFont_Advanced/BattleFloatingNumberAppear.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b79b7831deb2a994981aab39317e193e
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_can_trailing_light_trail_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b85a9e76d8d0c954c9d17aeb0514f388
+    m_Address: Assets/AssetsPackage/UI/rod/line_rod_title1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b86cd2b90a833814a8e2ecc0e03b08c2
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_fishingrodpanel_bg_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8cbc788163934d489831a37f3d78ec4
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_47.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b94aa09d420eb8c488527141603f5960
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_70.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9a65bc7818a1b64fb30b90f409dc71e
+    m_Address: Assets/AssetsPackage/UI/settlement/sp_settlement_finger.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9b17a0d107af0741a264e8f5c777f77
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_show_single.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba1b6dab2f9db94418637475d7ea77a9
+    m_Address: Assets/ABPackage/pkgUIRes/FXTextures/T_Noise_Liquid.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba3815cb382ecd24586a8c3340f3b1e2
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_info_5.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba43dd1170641034093c4672b79bbd28
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_can_falling_light_star_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba9f74ea1b868c24282b4d4da54c3b94
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishinginfo_mask_22.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb9c7353a9a69c349803317ce46d9bc0
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_bag_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbd49ac9eccd13d459087e2db1a7ca85
+    m_Address: Assets/AssetsPackage/UI/social/bg_social_background.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc2489afe7e36b441893273c6efbc60b
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_39.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd1df1713f765c84c93530f5e0a23413
+    m_Address: Assets/AssetsPackage/Animation/texture/Object_043.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd8442761bcc78241bb807f6ba206e8e
+    m_Address: Assets/AssetsPackage/UI/map/sp_card_upgrade.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdd52391e21d9104499dc976fd4a4ad9
+    m_Address: Assets/AssetsPackage/UI/grade/bg_fish_lake.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdff725dcc0adcb4bbcfa32074533512
+    m_Address: Assets/AssetsPackage/UI/camp/btn_camp_construct_pressed_green.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be3915afbdd0c6748a0b40170ee44ba5
+    m_Address: Assets/AssetsPackage/UI/gift/add_gift_1and1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: becc9c5b4246b1b4eaa072a5cb7dc3a1
+    m_Address: Assets/AssetsPackage/Fx/materials/materials_Advanced/fx_mat_ui_fishingpanel_glow_11.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf0d16f3b5fb8d3429ae1005e7a70b75
+    m_Address: Assets/AssetsPackage/Animation/texture/star_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf356623efa97c047917b12c36719585
+    m_Address: Assets/AssetsPackage/Animation/ui/BattlepassPanel/bar_battlepass_2.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf5b4cc803258544aa96aede546c7e6b
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rewardpopup_mask_10.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfab905248b4fca4c90955a1caaf2904
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_mask_07.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bff31629bfb18aa458dc4fa6208df4ff
+    m_Address: Assets/AssetsPackage/UI/appearance/btn_view.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0eed105583fa784ca26248561164e66
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel/slider_rotate_2.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c19661c5050ad0c4bad8c857c3b29524
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_star_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c231c2875e57f624488a6b028d3c6e74
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_bankheist_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c29c21f10f512e148ae842d23339540d
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_batched_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2b2358b196ec0e40968b9a350361fe3
+    m_Address: Assets/AssetsPackage/UI/shop/bg_batttlepass_reward.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2b68649af71e7a48936549d733a185a
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c33d3ff30fa82674d916b6026ebb2606
+    m_Address: Assets/AssetsPackage/UI/common/icon_up.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3ab6c2c516dbce439360a9e9de78942
+    m_Address: Assets/AssetsPackage/Animation/ui/CampPanel/camp_target.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3fee7c2f1120f340abc237b081cf311
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rodpanel_fullstar_glow_lizi_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4010ceff4b11884584eb587995a88d5
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_ray.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c40f391534f83d84598c0200a076db5b
+    m_Address: Assets/AssetsPackage/UI/common/sp_advert.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4124f8b00d469f4694ce0e274a8ec36
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_10.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c43433c8caf847348b5b22be314075d3
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_6_glow_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c550375a1b05d264c88880192dc31a2f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_fishboss_trail_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5991d7ebe422d84e9aa0c4c0a2f2409
+    m_Address: Assets/ABPackage/pkgUIRes/FXTextures/Fx_tex_noise_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5ac5330d9244d14cb1c6c6c99a7b663
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_noise_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c72e51f6907862649b09e5227d3498d1
+    m_Address: Assets/AssetsPackage/Animation/material/trail_015_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7b2ac4786170de4184bc0ccfbd0192b
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingRodPanel/star_huxi.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7f92dea57374154c9e9f44f44d08392
+    m_Address: Assets/AssetsPackage/UI/battlepass/sp_battlepass_claim.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8405d680e3edf249aff294df061e3ea
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_36.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8916adafc9988b41b7b1523f6f52644
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_11.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8cbc94c1ee0f064ea926b156956da2b
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca171ab94342d09479f4778a216b113b
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_supplydrop_beilv_show_glow_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb0b878fcf8a05c4c8597857e686fbe1
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_tips_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb1390cc715cd9046b323592e390e17d
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/info_show_1.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbf4e4249cd90f04ba9dc6854d23c787
+    m_Address: Assets/AssetsPackage/UI/loading/bg_loading_4.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cce48cda804c5404a94c49c427149993
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bar_battle_bg_45.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd6e0b18297003b42bc247a904e6ad54
+    m_Address: Assets/AssetsPackage/Animation/ui/common/btn_play.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd7458cc73f41d24588efca987abafdc
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bg_tips.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cdf70e6da31721449ab4640d4fa1abe7
+    m_Address: Assets/ABPackage/pkgUIRes/FXTextures/Fx_tex_glow_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cdff5223951439a44b83882cc93ada81
+    m_Address: Assets/AssetsPackage/UI/loading/sp_loading_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf0a3742213073b468ed6e9f2803f751
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingMapPanel/FishingMapPanel_bg_bar_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfc8e5b07b32c6b43b2d7ea1b9bb064c
+    m_Address: Assets/AssetsPackage/UI/loading/bg_loading_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d08983bedd7d48946b15d303a0b56d74
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_rodpanel_honorlevel_change_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1b8622ab31068a4394b5d85cf6875c1
+    m_Address: Assets/AssetsPackage/UI/battle/frame_battle_slider1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d22cd7045f825b54e9cac244022c7898
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingpanel_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2357526f4c7c7543bba93163f8c410a
+    m_Address: Assets/AssetsPackage/UI/camp/btn_camp_construct_pressed.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d363386ec2220784fb2f7a643b2176c4
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel/slider_rotate_1.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3cb730dc42e7714bb597ddc49c3c2c9
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_fishingrewardpanel_glow_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3e2fd76843192f4bb01ca3290a02d0d
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d461f56481322924a82a5d7a4b503a27
+    m_Address: Assets/AssetsPackage/UI/common/btn_blue.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d46d4ff814b70f44cb549bdc3e44e292
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_fly_single_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d526bd5dde148584aa9c286da5bd7774
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingRewardPanel/fail_FishEscape.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d563ed3d93b913643acb2ba9e0258179
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel/slider.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d60a3023ff41d8d4a9c8d3a512eb72c2
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_can_trailing_light_trail_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6411124098453a4d92c107b9ab9f9da
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_RewardPopupPanel_mask_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d665a1c787c80d444ae66c59c55f3565
+    m_Address: Assets/AssetsPackage/UI/common/bg_reward_title.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6d1c719838b2f94ab81089b8b9dd128
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_eventbreakdrill_reward_popup_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d70b9470db1880d4b966c90385029123
+    m_Address: Assets/AssetsPackage/Animation/ui/common/btn_contruct.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7131f76948ebf847a2b2f08ffb62947
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_single_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7268f971db3c1741b69584bf834621e
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_batched_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7db462a79bcf4c488b00bf5bac55226
+    m_Address: Assets/AssetsPackage/Animation/ui/CloudTransition/cloud_out.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8fdd32aa7187b949957688b34f60f05
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_eventpinball_bg_light_most_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d904ffd57d8d53647a09c2d6c6b1cc96
+    m_Address: Assets/AssetsPackage/Animation/ui/common/rewardfly_fly_single.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9054361c58b1164993af310772150ec
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_eventwashing_scene_foma_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d991d250bef54cf49a4ac9b96f0cd5d5
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_line_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: daded3f7c733910408c89ba4e2e2d915
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_show_single_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: daee5ced80d03d242a133e9e7dfda47f
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_05.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dbc9fcc8b984bbc46bb0237cb00200ba
+    m_Address: Assets/AssetsPackage/Animation/material/star_002_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dbeb9ac5e2daa7d46b25d17762f3408e
+    m_Address: Assets/AssetsPackage/UI/social/btn_common_blue_short.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc1fc5db36282804ba47b5eea361d063
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/weight_out.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dcafe80627daca341ab47e9a6b4f9ee2
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_offerchainschest_vault_chain_reward_light_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dcf8a81b49f625c489336d2504a61686
+    m_Address: Assets/AssetsPackage/Animation/ui/common/btn_auto.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dde03ce2384f36841ac465488b8348b4
+    m_Address: Assets/AssetsPackage/art/fishingrodback/materials/UI_rodgiftback.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de344df4f4dd3824f91eb9254006cecb
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_playergradeaquarium_mask_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de92cdcaba898de4398a5f2f27af6e24
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_supplydropgame_cash_play_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dea25e1d42e1ef841b677051ed0ea395
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_fishingrodpanel_bg_mask_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dfec2eb376c1378479e5a64c5009f5d4
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/Event_report.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e18b0dd702a090940b76eb51efb7fc3a
+    m_Address: Assets/AssetsPackage/Animation/material/Object_006_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1931b3e7502b9d46a6d5b7e37c82e2c
+    m_Address: Assets/AssetsPackage/UI/shop/bg_shop_resource_item_3.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1fa53d35386166448c857aa5ec19964
+    m_Address: Assets/AssetsPackage/Animation/material/Object_042_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1fb0b47f756056409695489453ceea7
+    m_Address: Assets/AssetsPackage/UI/grade/bg_fish_river.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e435bfae024ec3c47abe66dec8290cea
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_5_line_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4cf023ef07976744b78885a281c0ea1
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_reward_fishcard_upgrade_noise_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e52ecfc060c97c249824fc77eb0c173b
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel_Advanced/icon_fish_left.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e588dc2bcc3d40f4d9f23b0cbf6cebbc
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_RewardPopupPanel_mask_05.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e69c14f621c22984a8038554aebb5768
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_5_glow_04.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7e1010d98f18994baeadfb0bd89cf6e
+    m_Address: Assets/AssetsPackage/UI/rod/tag_rod_trait_duel.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8d419e66345d0e4aa7975ff8dbd5161
+    m_Address: Assets/AssetsPackage/UI/rank/bg_event_rank_big_reward.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8f0fd2c482ead54d8ee38f4d6b032aa
+    m_Address: Assets/AssetsPackage/Animation/ui/FishingRodPanel/star_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e902b4841af2c7e4e9cbc6904fa5cd07
+    m_Address: Assets/AssetsPackage/UI/advert/icon_advert.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9106ccee15e1d840ad21b97df84960a
+    m_Address: Assets/AssetsPackage/UI/map/bg_map_info_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea3417cb537a2c74cbed4b4baeaccef3
+    m_Address: Assets/AssetsPackage/UI/rod/bg_rod_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea61da13f6bdf854fb7cb47dcd11b9d4
+    m_Address: Assets/AssetsPackage/UI/common/bg_more_button.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea843cf856aaf564d838ff9487092202
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_fishingrodpanel_bg_mask_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb89400912c737b468ad0be4b785a1b2
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_reward_fishcard_upgrade_mask_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec0b800cb1cb91e4db4f28b5090f4f45
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_offerchainschest_vault_chain_reward_selected_lizi_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec290f0dd83f1d44c9d5b5122d0aec86
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_caidai_mask_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec93449e8e0987e43815bc7aa7c3ba6e
+    m_Address: Assets/AssetsPackage/UI/settlement/bg_settement_target.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eca6e8cfe247fb54995ad24c3a7509a3
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/Event_report.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ecd8ed335f2f19441999e827c8010bb2
+    m_Address: Assets/AssetsPackage/Animation/ui/p_fishingPanel_Advanced/icon_fish_right.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eda76ae8c34daed4bae7ce67b6cd172e
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_fishingrewardpanel_glow_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edcb15205be38174a904a5e89e7a3726
+    m_Address: Assets/AssetsPackage/UI/supplydrop/icon_supplydrop_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee21a0d0ee8c98343bc5736d5bc7fa8e
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_mask_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee2e04df91ab129438d0e21219d4ac8a
+    m_Address: Assets/AssetsPackage/Animation/ui/common/tips_common_show.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef22c4c4880b2204cb00e135851d74df
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_fishingrodpanel_bg_triangle_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef559a1bab77b934fb261358c405b82d
+    m_Address: Assets/AssetsPackage/UI/rod/bg_rod_power.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eff56f2a0e13c5d4889879ba68a3ee8a
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rodpanel_fullstar_glow_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f02b9ec670a2c9d40926c47c4f01c97c
+    m_Address: Assets/AssetsPackage/UI/grade/bg_fish_deepsea.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f050bad9c78b7934cbd79b447583df8a
+    m_Address: Assets/AssetsPackage/Animation/ui/BattlepassPanel/bar_battlepass.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f13127c6a86adf248a27ef55b44a6033
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_4_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1b89b951125f3947be311519a8e661e
+    m_Address: Assets/AssetsPackage/Animation/ui/HomePanel/btn_hud_yugan.controller
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f326483748c108c459f2c3692e0fe7a9
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_rewardfly_out_bag_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f50b4510daf6e73469e6fad601cf0469
+    m_Address: Assets/AssetsPackage/UI/common/bg_common_empty.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f558081e49dcea447b152e22745505bd
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_common_glow_06.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f58e7a6dfc4193849a9fb59e15e000ce
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/icon_battle_bashou_45.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5c8571bb322b1d4c817cded87c998cb
+    m_Address: Assets/AssetsPackage/UI/battle/btn_hud_battle_play_green.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f613c20809abefb41a72397c914fbbbd
+    m_Address: Assets/AssetsPackage/UI/social/icon_social_arrow.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f669841cd23e9dd43b0cd03c8f26346e
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_2_glow_02.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f763a8a8fe506d043801d51c40874d70
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_noise_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f76aa4c19d6ad8b4fbdd1c470b89bc1e
+    m_Address: Assets/AssetsPackage/Animation/ui/p_settlementPanel/xingxing_saoguang.anim
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7cc9bf70c7996a4d9d331bce51a1fe7
+    m_Address: Assets/AssetsPackage/Animation/material/Object_010_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8090169d4bd73c4c951628eb68f95c7
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_eventpinball_light_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f834f16bbc09566489d9bccd2548634e
+    m_Address: Assets/AssetsPackage/UI/loading/sp_loading_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9b19c2a81cccbf47979aa2c581f882e
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_common_glow_30.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9d73ca9b5782f54bb1a444a7e6894fd
+    m_Address: Assets/AssetsPackage/Fx/textures/fx_tex_trail_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa7d7ad5696468c49ac29777e0a6373f
+    m_Address: Assets/AssetsPackage/Animation/material/Object_002_vx.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa926e2d33a1bda40bd7ecfa2419a645
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_supplydrop_beilv_show_4_line_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: facfe956e42845c4989f5a1be7ecd104
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_luckycards_wishprize_loop_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fishrod
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb302dd1925118d4f93464d25b9abe9f
+    m_Address: Assets/AssetsPackage/UI/map/bg_fish_card_background.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb9960a833ebd4444bbdb6ddb8c6acd6
+    m_Address: Assets/AssetsPackage/UI/Activity/bg_circle.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbc60289d09e73b4f98d1042d300b647
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/icon_fish_boss_gray.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fcaa588372e76b1439ab80315ed5a285
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_RewardPopupPanel_mask_03.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fcb073fef93947d458b9025723c8be1b
+    m_Address: Assets/AssetsPackage/UI/social/icon_social_like.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd634b81e46644443ba8fe7e81f81a0b
+    m_Address: Assets/AssetsPackage/Animation/material/fx_mat_ui_eventbreakdrill_reward_show_star_01.mat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe7d1121134a22c499c83b2c2e07339f
+    m_Address: Assets/AssetsPackage/Animation/texture/trail_015.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fee684514ede6ee40b59cbeed159395e
+    m_Address: Assets/AssetsPackage/UI/supplydrop/sp_supplydrop_tips_4.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIHome
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff3b11f71888dd643a395b0fe0a29621
+    m_Address: Assets/AssetsPackage/UI/battle/New Folder/bar_fish_bg.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffd77e6379d75ec4aa8daf18a81588be
+    m_Address: Assets/AssetsPackage/Animation/texture/fx_tex_ui_battlepasspanel_unlock_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - minibp
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffdb3e4ab1534334d9fe89a4edf0fe9f
+    m_Address: Assets/AssetsPackage/Fx/textures/fx_tex_glow_03.tga
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIFishing
+    - UIHome
+    - UIReward
+    - pack
+    - preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 2b420ef1fd7d56b4f86537c540c40803, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 10b5f63dde04a5f4888f938338103d2a, type: 2}
+    - {fileID: 11400000, guid: f9c5384779e765e428bdfc5a52598f55, type: 2}

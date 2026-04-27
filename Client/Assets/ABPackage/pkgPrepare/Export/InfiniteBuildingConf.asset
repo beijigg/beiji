@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10329b288f550294e831527316fd68c6, type: 3}
+  m_Name: InfiniteBuildingConf
+  m_EditorClassIdentifier: 
+  FreezeCrane: 0
+  NextBlockToSpawn: 0
+  blockDestroyDelay: 2000
+  craneAnchorOffset: {x: 0, y: -0.2}
+  blockAnchorCoefficient: 0.8
+  blockSpawnOffset: {x: 0, y: -0.5, z: 0}
+  blockDriftOffset: 0.6
+  blockDestroyThreshAngle: 5
+  maxDistanceOnly: 0
+  hasAutoDistance: 0
+  blockRestingOffset: -3.25
+  blockDestroyOffset: -8
+  deathWallOffset: -15
+  snapThresh: 0.15
+  blockDepth: 20
+  blockFreezeVelocity: 0.1
+  blockFreezeAngularVelocity: 0.1
+  blockFreezeAcc: 1.5
+  blockFreezeAngularAcc: 20
+  craneCycleHalfDistance: 1.8
+  craneLineThickness: 0.03
+  skyLoopTriggerHeight: 1200
+  skyLoopOffsetDelta: 0.2
+  fxCollapse: {x: -0, y: -8, z: -0}
+  fxCloud: {x: -0, y: -5, z: -0}
+  fxCloudAppearHeight: 0
+  fxFall: {x: 0, y: 0, z: 0}
+  fxPerfect: {x: 0, y: 0, z: 0}
+  animationDurationRange:
+    x: 0.33
+    y: 0.66
+    z: 0.2
+  glassColor: {r: 0.4641509, g: 0.34566474, b: 0.16726948, a: 1}

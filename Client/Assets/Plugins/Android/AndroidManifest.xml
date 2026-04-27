@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.fishinggame.cn" xmlns:tools="http://schemas.android.com/tools">
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <application android:extractNativeLibs="true" android:usesCleartextTraffic="true">
+    <activity android:name="com.unity3d.player.UnityPlayerActivity" android:theme="@style/UnityThemeSelector">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" android:host="fishingtraveliae.onelink.me" android:pathPrefix="/jT1Q" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:host="mainactivity" android:scheme="zzft" />
+      </intent-filter>
+      <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+      <meta-data android:name="google_analytics_default_allow_analytics_storage" android:value="true" />
+      <meta-data android:name="google_analytics_default_allow_ad_storage" android:value="true" />
+      <meta-data android:name="google_analytics_default_allow_ad_user_data" android:value="true" />
+      <meta-data android:name="google_analytics_default_allow_ad_personalization_signals" android:value="true" />
+    </activity>
+    <meta-data android:name="CHANNEL" android:value="GooglePlay" />
+  </application>
+  <queries>
+    <provider android:authorities="com.fishinggame.cnfacebook.katana.provider.PlatformProvider" />
+    <!-- allows app to access Facebook app features -->
+    <provider android:authorities="com.fishinggame.cnfacebook.orca.provider.PlatformProvider" />
+    <!-- allows sharing to Messenger app -->
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+    </intent>
+  </queries>
+</manifest>

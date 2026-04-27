@@ -1,0 +1,279 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4019903970547343440
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 241333728529970096}
+  - component: {fileID: 5533392724134000915}
+  m_Layer: 0
+  m_Name: aquarium02
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &241333728529970096
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019903970547343440}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4712221347368512038}
+  - {fileID: 4977449907384563430}
+  - {fileID: 5778025989767959671}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5533392724134000915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019903970547343440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b0d6aac7ffaac6419c521ff2b34958d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cameraManager: {fileID: 3578815572431614205}
+  fishManager: {fileID: 440964708949237865}
+  fishEggManager: {fileID: 7589909067805158233}
+  obstacleManager: {fileID: 6080438310613121773}
+--- !u!1001 &3609300559700352462
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 241333728529970096}
+    m_Modifications:
+    - target: {fileID: 4376965158512869524, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_Name
+      value: Obstacle
+      objectReference: {fileID: 0}
+    - target: {fileID: 6052541453425116262, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_Name
+      value: aquarium02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 763099f79103d5f4d8872f0b48a8cf46, type: 3}
+--- !u!4 &5778025989767959671 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7077797941172685241, guid: 763099f79103d5f4d8872f0b48a8cf46,
+    type: 3}
+  m_PrefabInstance: {fileID: 3609300559700352462}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6080438310613121773 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7382738796758673187, guid: 763099f79103d5f4d8872f0b48a8cf46,
+    type: 3}
+  m_PrefabInstance: {fileID: 3609300559700352462}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f880fefae71a49a4d9da4c02cdee80cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &7589909067805158233 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6575829031604991639, guid: 763099f79103d5f4d8872f0b48a8cf46,
+    type: 3}
+  m_PrefabInstance: {fileID: 3609300559700352462}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52eef0a5dc6412941af35d884cfe6e9b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1001 &7491642323939073223
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 241333728529970096}
+    m_Modifications:
+    - target: {fileID: 2514377836209285665, guid: d88a59b423d86b846a6256d42a1ac543,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2514377836209285665, guid: d88a59b423d86b846a6256d42a1ac543,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2514377836209285665, guid: d88a59b423d86b846a6256d42a1ac543,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3128421664564128447, guid: d88a59b423d86b846a6256d42a1ac543,
+        type: 3}
+      propertyPath: m_Name
+      value: FishManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d88a59b423d86b846a6256d42a1ac543, type: 3}
+--- !u!114 &440964708949237865 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7055229739200199854, guid: d88a59b423d86b846a6256d42a1ac543,
+    type: 3}
+  m_PrefabInstance: {fileID: 7491642323939073223}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf1294747a3c53458d79902e35db7dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &4977449907384563430 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2514377836209285665, guid: d88a59b423d86b846a6256d42a1ac543,
+    type: 3}
+  m_PrefabInstance: {fileID: 7491642323939073223}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8296639251564240594
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 241333728529970096}
+    m_Modifications:
+    - target: {fileID: 3622786532855067892, guid: b10d0c5eb001d974ba903a44604ad6a8,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622786532855067892, guid: b10d0c5eb001d974ba903a44604ad6a8,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622786532855067892, guid: b10d0c5eb001d974ba903a44604ad6a8,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622786532855067892, guid: b10d0c5eb001d974ba903a44604ad6a8,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622786532855067892, guid: b10d0c5eb001d974ba903a44604ad6a8,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4794386076609326639, guid: b10d0c5eb001d974ba903a44604ad6a8,
+        type: 3}
+      propertyPath: crossbowlow
+      value: 
+      objectReference: {fileID: 567010878079342007}
+    - target: {fileID: 7825264149173131901, guid: b10d0c5eb001d974ba903a44604ad6a8,
+        type: 3}
+      propertyPath: m_Name
+      value: AquariumCameraRoot
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b10d0c5eb001d974ba903a44604ad6a8, type: 3}
+--- !u!4 &567010878079342007 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8430166836531628901, guid: b10d0c5eb001d974ba903a44604ad6a8,
+    type: 3}
+  m_PrefabInstance: {fileID: 8296639251564240594}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3578815572431614205 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4794386076609326639, guid: b10d0c5eb001d974ba903a44604ad6a8,
+    type: 3}
+  m_PrefabInstance: {fileID: 8296639251564240594}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f7a57aea558e2a4391082863cca5477, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &4712221347368512038 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3622786532855067892, guid: b10d0c5eb001d974ba903a44604ad6a8,
+    type: 3}
+  m_PrefabInstance: {fileID: 8296639251564240594}
+  m_PrefabAsset: {fileID: 0}

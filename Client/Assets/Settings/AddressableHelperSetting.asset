@@ -1,0 +1,578 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 218c59bf2d66c0c40b2118af7c5cdc61, type: 3}
+  m_Name: AddressableHelperSetting
+  m_EditorClassIdentifier: 
+  MamualGroupNames:
+  - Built In Data
+  - Default Remote  Group
+  - FxFirstOther
+  - UIBase
+  - EnvBuildingToolsOther
+  - EnvBuildingFirstOther
+  - EnvBuildingAudio
+  - Scenes
+  - Default
+  MamualGroupNamePrefixs:
+  - Localization-
+  GroupDefines:
+  - name: IngameDebugConsole
+    folder: '{"guid":"92d7bebeedbdb694685b1e833a57192e","path":"Assets/AssetsPackage/IngameDebugConsole/IngameDebugConsole"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: Shader
+    folder: '{"guid":"ff54f1101c7d1074d92c08168582dca0","path":"Assets/ABPackage/pkgShader/Export"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: Prepare
+    folder: '{"guid":"69f23057169738c438415c9d38e316c2","path":"Assets/ABPackage/pkgPrepare/Export"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: UIResAtlas
+    folder: '{"guid":"15a1cce723453ee4e876b79f43d3f2c4","path":"Assets/ABPackage/pkgFirstPackage/UIResAtlas/Export"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: Stages
+    folder: '{"guid":"4c428bcab0c36404ea55aaa8b4de8e90","path":"Assets/ABPackage/Stages"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: AudioVoice
+    folder: '{"guid":"ab902e4dd6dab144cbebf9ab0bb64b4a","path":"Assets/ABPackage/pkgFirstPackage/AudioVoice"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: preload
+    - m_LabelString: pack
+  - name: Audio
+    folder: '{"guid":"e031c70b78073f540bc94397c3be53ba","path":"Assets/ABPackage/pkgFirstPackage/Audio"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: PanelFP
+    folder: '{"guid":"fe18953b49631c540b5cacf90cafadd6","path":"Assets/ABPackage/pkgFirstPackage/Panel"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: FishFP
+    folder: '{"guid":"992897a85449ffa478384fa65ca441e8","path":"Assets/ABPackage/pkgFirstPackage/Fish"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: Hand
+    folder: '{"guid":"34ab1d07469954b4ebc5d6c72eab07e3","path":"Assets/ABPackage/pkgFirstPackage/Hand"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: RodFP
+    folder: '{"guid":"49ee54aaf8b19c34bae651a229b98f47","path":"Assets/ABPackage/pkgFirstPackage/Rod"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: FishDownload
+    folder: '{"guid":"f4fc93da1e2f88141965958014706c31","path":"Assets/ABPackage/pkgDownloads/Fish"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: PropDownload
+    folder: '{"guid":"974c15eaada258141b648c579697f0c3","path":"Assets/ABPackage/pkgDownloads/Prop"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: RodDownload
+    folder: '{"guid":"f5c4973dfe574df42a719a2713ca60ae","path":"Assets/ABPackage/pkgDownloads/Rod"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: HandDownload
+    folder: '{"guid":"9e4fc313776dd8c45b7bcc7e28585309","path":"Assets/ABPackage/pkgDownloads/Hand"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: Anim
+    folder: '{"guid":"3850a5239c876e445a86a4641c28d63b","path":"Assets/ABPackage/AnimCommon"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: Splines
+    folder: '{"guid":"8865ded3c37c22b4a8704e009d048bc7","path":"Assets/ABPackage/Splines"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: fishingline
+    folder: '{"guid":"bbc70a95366078a4f88e56286f04da5d","path":"Assets/AssetsPackage/art/fishingrod/reel/textures/fishingline"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: Misc
+    folder: '{"guid":"168bd5b0131ed6e438c4dbec50349472","path":"Assets/ABPackage/Misc"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: EnvBulidingTools
+    folder: '{"guid":"c62cc47f7c48f9a459c9147d63c2ce74","path":"Assets/ABPackage/pkgFirstPackage/EnvBulidingTools"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: EnvBuilding01
+    folder: '{"guid":"c32495f8f956d5d47b451ce6c9a6c201","path":"Assets/ABPackage/pkgFirstPackage/EnvBuilding01"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: EnvBuilding02
+    folder: '{"guid":"b098967137d31734c96f2d126f113655","path":"Assets/ABPackage/pkgFirstPackage/EnvBuilding02"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: EnvBuilding03
+    folder: '{"guid":"dfe74e6674917884cbcf1212df0bf76f","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding03"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding04
+    folder: '{"guid":"667a821f5452d794f844cfb328b71683","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding04"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding05
+    folder: '{"guid":"a680a866d89eb7d4dab64e56f125c0e4","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding05"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding06
+    folder: '{"guid":"46156b26db1b32947992ec6bf633659b","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding06"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding07
+    folder: '{"guid":"326d2dbf58b4d9f4d87b1da650b830b7","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding07"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding08
+    folder: '{"guid":"865bab917b9e6e444ad89cd5e2833dd1","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding08"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding09
+    folder: '{"guid":"76ce2b163a606434e9b9bcf15e9862a0","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding09"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding10
+    folder: '{"guid":"ac3ce5a771283ab448456bdc0559afcf","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding10"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding11
+    folder: '{"guid":"aba50e4d3c5fcf54fbc67df3023d2c2b","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding11"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding12
+    folder: '{"guid":"bbd899abd4c20584cb992a10ada21e96","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding12"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding13
+    folder: '{"guid":"47605a7da87774d49b48bd95b077b201","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding13"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding14
+    folder: '{"guid":"c4ee1e6860b5d3d47bbc5a3cc9b97494","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding14"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding15
+    folder: '{"guid":"23e1be80cb9702a49855bae25a70c7e6","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding15"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding16
+    folder: '{"guid":"4e210248338e60a4ba64d1f2e85f2647","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding16"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding17
+    folder: '{"guid":"1dac73b90271b9d45bf78f7c48bbbf13","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding17"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding18
+    folder: '{"guid":"f2901208090aca249aeddcccc0cf1d86","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding18"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding19
+    folder: '{"guid":"9c2b106e38e46944aac6a61a53b47011","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding19"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding20
+    folder: '{"guid":"29e848e045a8b8149adbfa5adcf73e8b","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding20"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding21
+    folder: '{"guid":"9e31dc91e4d502c4b80304871cf1c9e4","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding21"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding22
+    folder: '{"guid":"77bfd299f212b6f4db03f14460fcb317","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding22"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding23
+    folder: '{"guid":"8d8767000405a6141a9ec0e79a78913c","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding23"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding24
+    folder: '{"guid":"4739a2aaf11d6e54998243c318159e39","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding24"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding25
+    folder: '{"guid":"726f299647c62bd4491d7b7252c3fc07","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding25"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding26
+    folder: '{"guid":"e3e62c746514ea9409baca4574aabfc7","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding26"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding27
+    folder: '{"guid":"8ed323f819ced1448a9d632282372471","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding27"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding28
+    folder: '{"guid":"c2d91461155baeb4e91122ac4e684d48","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding28"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding29
+    folder: '{"guid":"6e86c71fa0733814eb8f3759778967be","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding29"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding30
+    folder: '{"guid":"244482aeb0ebf7346a4280f4c981fc8e","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding30"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding31
+    folder: '{"guid":"186c366289a72f54db8021e945d3b5fb","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding31"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding32
+    folder: '{"guid":"672ac698eea471f45af8fa8043e9870b","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding32"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding33
+    folder: '{"guid":"b182fc82967bd184793d51dba53b07fc","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding33"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding34
+    folder: '{"guid":"52bda4bc64334d747ab627c9ef2dd7d4","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding34"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding35
+    folder: '{"guid":"428b1d0f7d7884946af90132dc850a6b","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding35"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding36
+    folder: '{"guid":"dc2f1e5b58702cb429247b95bdf00499","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding36"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding37
+    folder: '{"guid":"ceff2fc08161a4f43bc99f1dece920f0","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding37"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding38
+    folder: '{"guid":"25aba930e87ce59499edb91f536dae80","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding38"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding39
+    folder: '{"guid":"1eb9ce49832de174cad72a5e06195755","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding39"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EnvBuilding40
+    folder: '{"guid":"82eb133e256a3ef428b79430c768a7b4","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding40"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: Room02
+    folder: '{"guid":"74d824ed26e70a446941667b919b2e9d","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/Room02"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: Room01
+    folder: '{"guid":"5394215cb7cf8a44c92d0354483959d1","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/Room01"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: InfiniteBuilding
+    folder: '{"guid":"435292bc3c4600a4f86b1e82cf02bdfb","path":"Assets/ABPackage/pkgDownloads/InfiniteBuilding"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: EventFishingDuel
+    folder: '{"guid":"0a1bfeea0674d764b8d339ce02243ba5","path":"Assets/ABPackage/pkgFirstPackage/EventFishingDuel"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: entermap
+  - name: BannerSingle
+    folder: '{"guid":"5191097b5be3d494a8bf7823342f7e03","path":"Assets/ABPackage/pkgSeparately/BannerSingle"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: IconSingle
+    folder: '{"guid":"d779b7cedfad1e146b519034f0c699ff","path":"Assets/ABPackage/pkgSeparately/IconSingle"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: PanelSingle
+    folder: '{"guid":"301bd1df72dc7c84abd06eaf761bfcee","path":"Assets/ABPackage/pkgSeparately/PanelSingle"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: AquariumUIPrefabs
+    folder: '{"guid":"7127a56e800b86e41b73ebb852bb8453","path":"Assets/ABPackage/pkgFirstPackage/AquariumUIPrefabs"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: FishingAquarium
+    folder: '{"guid":"0d6f1288db445ea42945653a1b42817d","path":"Assets/ABPackage/pkgFirstPackage/Aquarium/AquariumCommon"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: FishingAquariumScene
+    folder: '{"guid":"b7d8a08a9da6dc54485186b0fb361494","path":"Assets/ABPackage/pkgFirstPackage/Aquarium/AquariumScene"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: FishingAquariumSceneDownload
+    folder: '{"guid":"3eb8136bcc0c89445a3ed6290ad67b23","path":"Assets/ABPackage/pkgDownloads/AquariumDownload"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: entermap
+  - name: UIResAtlasDownload
+    folder: '{"guid":"5c0ed82e7561db34c8fb8e6d891e70b4","path":"Assets/ABPackage/pkgDownloads/UIResAtlas/Export"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: EventScratchTicket
+    folder: '{"guid":"88d2dc5a788cebf4c87de377bbfa7dd9","path":"Assets/ABPackage/pkgDownloads/EventScratchTicket"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels: []
+  - name: SupplyDrop
+    folder: '{"guid":"e2d5a514f27729b4299a76b363fe2c9a","path":"Assets/ABPackage/pkgDownloads/SupplyDrop"}'
+    template: {fileID: 11400000, guid: 32e60196e37ee144896230d6223a6223, type: 2}
+    labels:
+    - m_LabelString: entermap
+  - name: EnvMapDownload
+    folder: '{"guid":"b0923c16d7c31ba4fa15af99d5bef22d","path":"Assets/ABPackage/pkgDownloads/EnvMapDownloads"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: EnvMap
+    folder: '{"guid":"3fff273f82bfcc34faa5693470eb15d5","path":"Assets/ABPackage/pkgFirstPackage/EnvMap"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: preload
+    - m_LabelString: pack
+  - name: EnvBuilding04_2
+    folder: '{"guid":"9b4603be294ffca41999bb1ca092f426","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding04_2"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: EnvBuilding02_2
+    folder: '{"guid":"e8bd914538f54a64e8e26d83231f8ea9","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding02_2"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: EnvBuilding05_2
+    folder: '{"guid":"efe57125959436d4189d2ee0e3e7783b","path":"Assets/ABPackage/pkgDownloads/EnvBuildingDownloads/EnvBuilding05_2"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels: []
+  - name: EventTargetNovice
+    folder: '{"guid":"80a72f73332ab1c44a704ca4b9161b21","path":"Assets/ABPackage/pkgFirstPackage/EventTargetNovice"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  - name: arttext_firstpackage
+    folder: '{"guid":"27639403149f06349840e5522a606e4f","path":"Assets/ABPackage/pkgFirstPackage/arttext_firstpackage"}'
+    template: {fileID: 11400000, guid: d1116100ceb7a9246a9dfdbc4ab6c5ec, type: 2}
+    labels:
+    - m_LabelString: pack
+    - m_LabelString: preload
+  GroupFolderDefines:
+  - name: EventTarget
+    folder: '{"guid":"9ddb09554e021414b9ca04885427071b","path":"Assets/ABPackage/pkgDownloads/EventTarget"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: PanelDownload
+    folder: '{"guid":"459a1294858b24944aeb84068fa3ef41","path":"Assets/ABPackage/pkgDownloads/PanelGroup"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventPartner
+    folder: '{"guid":"045a277008125924ab301723958da8ca","path":"Assets/ABPackage/pkgDownloads/EventPartner"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventWashing
+    folder: '{"guid":"faf3517cdcdda8c449be3eba4abf4890","path":"Assets/ABPackage/pkgDownloads/EventWashing"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventDigging
+    folder: '{"guid":"87ae266f30441334cae6b302f20a6afb","path":"Assets/ABPackage/pkgDownloads/EventDigging"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventPinball
+    folder: '{"guid":"a67f884fedd234943be4e05398e6d70a","path":"Assets/ABPackage/pkgDownloads/EventPinball"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventShooting
+    folder: '{"guid":"9b6fcb6d313d7de44bb63234828ab403","path":"Assets/ABPackage/pkgDownloads/EventShooting"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventBreak
+    folder: '{"guid":"8f96e034477539d4198abd86a936e657","path":"Assets/ABPackage/pkgDownloads/EventBreak"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventCan
+    folder: '{"guid":"0abbefa6e90a81342874cc49461965df","path":"Assets/ABPackage/pkgDownloads/EventCan"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventLuckMagic
+    folder: '{"guid":"26f1103fa42c8a34eb121eda1050b7c9","path":"Assets/ABPackage/pkgDownloads/EventLuckMagic"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventBingo
+    folder: '{"guid":"20f7e28213bf8834da0f31b889927634","path":"Assets/ABPackage/pkgDownloads/EventBingo"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventLuckyCards
+    folder: '{"guid":"c25f46b6ad6d9f44a819394d8d62e536","path":"Assets/ABPackage/pkgDownloads/EventLuckyCards"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventChallenge
+    folder: '{"guid":"eb203b91ae921274bbe238b8b6712126","path":"Assets/ABPackage/pkgDownloads/EventChallenge"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: OfferChainsChest
+    folder: '{"guid":"124f0ef48a511c44d8f5125efde82b34","path":"Assets/ABPackage/pkgDownloads/OfferChainsChest"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventPotion
+    folder: '{"guid":"8643b6b2e1180aa42aed8ff01fe10161","path":"Assets/ABPackage/pkgDownloads/EventPotion"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventGatherCore
+    folder: '{"guid":"b65959ef34a8ffe4fa73dffa70e9b117","path":"Assets/ABPackage/pkgDownloads/EventGatherCore"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: Fonts
+    folder: '{"guid":"50f3702f55cd42144863f5ffeaf8de61","path":"Assets/ABPackage/pkgFirstPackage/Fonts"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels:
+    - m_LabelString: preload
+    - m_LabelString: pack
+  - name: OfferJourney
+    folder: '{"guid":"f2f6637aef39ded409aaa34e7d2b0d23","path":"Assets/ABPackage/pkgDownloads/OfferJourney"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: OfferPinataPack
+    folder: '{"guid":"9825967323be6a84184e0b7860b843f3","path":"Assets/ABPackage/pkgDownloads/OfferPinataPack"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventPartnerGather
+    folder: '{"guid":"584452ba08554534c845cd033bb033a1","path":"Assets/ABPackage/pkgDownloads/EventPartnerGather"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: OfferSweep
+    folder: '{"guid":"5a0980471b1033944a720076fd9a3a91","path":"Assets/ABPackage/pkgDownloads/OfferSweep"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventBonusWheel
+    folder: '{"guid":"c691fa1b14a409b4f820c17df012846c","path":"Assets/ABPackage/pkgDownloads/EventBonusWheel/EventBonusWheel"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventPuzzle
+    folder: '{"guid":"f60a8e7f26167ae4bb8d2aaece17045e","path":"Assets/ABPackage/pkgDownloads/EventPuzzle"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: OfferDisco
+    folder: '{"guid":"f949a1ab2465f054e99ba8416a7c0b1c","path":"Assets/ABPackage/pkgDownloads/OfferDisco"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: Offer1Plus2
+    folder: '{"guid":"01c7bcb7a46498c44aae7e19f050f6af","path":"Assets/ABPackage/pkgDownloads/Offer1Plus2"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventSignup
+    folder: '{"guid":"ec25275da8a9d5945b020adb6f491999","path":"Assets/ABPackage/pkgDownloads/EventSignup"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventHookWheel
+    folder: '{"guid":"a489ede38c22f4e459cc4d0eb711585b","path":"Assets/ABPackage/pkgDownloads/EventHookWheel"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventPartnerStatue
+    folder: '{"guid":"a839f27621490ed4c9f9133846183472","path":"Assets/ABPackage/pkgDownloads/EventPartnerStatue"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: PanelGroupEnterMap
+    folder: '{"guid":"ed272413889254b41b5c6f0fd4b4c4a2","path":"Assets/ABPackage/pkgDownloads/PanelGroupEnterMap"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels:
+    - m_LabelString: entermap
+  - name: EventMowForTreasure
+    folder: '{"guid":"12448083047a888418a6164408bea6a2","path":"Assets/ABPackage/pkgDownloads/EventMowForTreasure"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: SocialRush
+    folder: '{"guid":"f466869c3f185d24ba9f27c393a8a770","path":"Assets/ABPackage/pkgDownloads/EventSocialRush"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventCubeMelt
+    folder: '{"guid":"eaee974550e4b064596af57cda993539","path":"Assets/ABPackage/pkgDownloads/EventCubeMelt"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: FxFP
+    folder: '{"guid":"ed0092f47d3e26c48b4ccea747b495c5","path":"Assets/ABPackage/pkgFirstPackage/Fx"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels:
+    - m_LabelString: preload
+    - m_LabelString: pack
+  - name: OfferStoryChain
+    folder: '{"guid":"7ed3418b0d826374091d346a2440057a","path":"Assets/ABPackage/pkgDownloads/OfferStoryChains"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: OfferCapsule
+    folder: '{"guid":"c8a8dadfc146f764c90913e3dd8831b4","path":"Assets/ABPackage/pkgDownloads/OfferCapsule"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: OfferTreasureAscent
+    folder: '{"guid":"c1942cabc831647418f8ee0a1973457c","path":"Assets/ABPackage/pkgDownloads/OfferTreasureAscent"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventBossFight
+    folder: '{"guid":"8446e506cf1b9b943967e96b8d8d3bf9","path":"Assets/ABPackage/pkgDownloads/EventBossFight"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventMatch
+    folder: '{"guid":"b9c5e1f20a1b4174c86c7ecf650e84f7","path":"Assets/ABPackage/pkgDownloads/EventMatch"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventPinballUncountable
+    folder: '{"guid":"f3177cec31ca64d42abad422d1ef1aa8","path":"Assets/ABPackage/pkgDownloads/EventPinballUncountable"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: Event1v1Battle
+    folder: '{"guid":"e81d779280638274b9575b09cde61ca8","path":"Assets/ABPackage/pkgDownloads/Event1v1Battle"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventBlock
+    folder: '{"guid":"fe5fb38a8cbba714cb4c98210b20629f","path":"Assets/ABPackage/pkgDownloads/EventBlock"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: EventSmash
+    folder: '{"guid":"df197dd28a461be46b23ebc1ce84efaf","path":"Assets/ABPackage/pkgDownloads/EventSmash"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
+  - name: DailyPack
+    folder: '{"guid":"b56855fba202d6a4584f6f01aac1feb7","path":"Assets/ABPackage/pkgDownloads/DailyPack"}'
+    template: {fileID: 11400000, guid: 4de1b4178aaf03b47bfed64c7b961b91, type: 2}
+    labels: []
