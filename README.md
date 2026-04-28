@@ -46,6 +46,7 @@ git lfs pull
 1. 打开 Unity Hub，点击 **Add**（添加项目）
 2. 选择克隆下来的 `FT-Mini/Client` 目录（注意是 Client 子目录）
 3. 等待 Unity 首次导入资源（时间较长，请耐心等待）
+4. 默认使用Android 打开 **注意不要使用默认打开，资源转换成Android 会比较慢**
 
 ### 4. 首次导入完成后的确认
 
